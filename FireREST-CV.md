@@ -1,7 +1,8 @@
-_FireREST CV_ is a [REST](http://en.wikipedia.org/wiki/Representational_state_transfer) API for vision recognition support used in networked manufacturing, with an emphasis on pick-and-place use cases.
-_FireREST CV_ is a protocol for communicating with _smart cameras_. Each smart camera is assumed to have basic vision
-processing primitives handled by a _single board computer (SBC)_ with DMA access to a dedicated camera. 
-Camera use cases are individually handled by a _computer vision endpoint (CVE)_ responsible for that use case.
+_FireREST CV_ is a [REST](http://en.wikipedia.org/wiki/Representational_state_transfer) service for vision recognition support used in networked manufacturing, with an emphasis on pick-and-place use cases.
+_FireREST CV_ integrates _smart camera nodes_ into a factory network. Each smart camera node is
+n _single board computer (SBC)_ with DMA access to one or more dedicated cameras. 
+Each computer vision use case is handled by a _computer vision endpoint (CVE)_ that implements 
+REST commands for that use case.
 Each CVE:
 
 1. has access to the current camera image
