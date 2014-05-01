@@ -46,9 +46,9 @@ Save current camera image. Saved image is available to the CVE FireSight pipelin
 <table>
 <tr><th>HTTP</th><th>MIME</th><th>Camera Operation</th></tr>
 <tr>
-<td>GET</td>
-<td>application/json (UTF-8)</td>
-<td>Save current camera image as `saved.png`. The returned JSON is undefined.</td>
+<td>POST</td>
+<td>in:n/a<br>out:application/json (UTF-8)</td>
+<td>Save current camera image as `saved.png`. The returned JSON is undefined. POST'ed data is ignored.</td>
 </tr>
 </table>
 
@@ -64,7 +64,7 @@ and is used to create new CVE's dynamically using HTTP POST:
 <tr><th>HTTP</th><th>MIME</th><th>CVE Operation</th></tr>
 <tr>
 <td>POST</td>
-<td>application/json (UTF-8)</td>
+<td>in:application/json (UTF-8)<br>out:n/a</td>
 <td>Define a new or update an existing CVE FireSight pipeline</td>
 </tr>
 <tr>
