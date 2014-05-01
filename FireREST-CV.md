@@ -41,17 +41,6 @@ The raw image output of the selected camera is also available as PNG, which is l
 </tr>
 </table>
 
-Save current camera image. Saved image is available to the CVE FireSight pipeline as `saved.png`:
->http://scn411/firerest/cv/1/save
-<table>
-<tr><th>HTTP</th><th>MIME</th><th>Camera Operation</th></tr>
-<tr>
-<td>POST</td>
-<td>&rarr;application/json (UTF-8)</td>
-<td>Save current camera image as `saved.png`. The returned JSON is undefined. POST'ed data is ignored.</td>
-</tr>
-</table>
-
 ### REST CVE Selection and Configuration
 The keyword `cve`, followed by the CVE name (e.g., _cveabc_), specifies a CVE:
 >http://scn411/firerest/cv/1/cve/cveabc/...
@@ -109,6 +98,28 @@ The model output of a CVE's FireSight vision recognition pipeline is provided as
 <td>GET</td>
 <td>&rarr;application/json (UTF-8)</td>
 <td>Return FireSight pipeline JSON model output</td>
+</tr>
+</table>
+
+Save current camera image. Saved image is available to the CVE FireSight pipeline as `saved.png`:
+>http://scn411/firerest/cv/1/cve/cveabc/save
+<table>
+<tr><th>HTTP</th><th>MIME</th><th>Camera Operation</th></tr>
+<tr>
+<td>POST</td>
+<td>n/a&rarr;n/a</td>
+<td>Save current camera image as `saved.png`.</td>
+</tr>
+</table>
+
+Return saved camera image:
+>http://scn411/firerest/cv/1/cve/cveabc/saved.png
+<table>
+<tr><th>HTTP</th><th>MIME</th><th>Camera Operation</th></tr>
+<tr>
+<td>POST</td>
+<td>n/a&rarr;n/a</td>
+<td>Save current camera image as `saved.png`.</td>
 </tr>
 </table>
 
