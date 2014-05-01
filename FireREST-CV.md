@@ -21,10 +21,10 @@ Some SBC's such as Raspberry Pi Compute Module support 2 cameras.
 
 ### REST CVE Selection and Configuration
 <pre>http://scn411/firerest/cv/1/cve/firesightabc/...</pre>
-_FireREST-CV_ uses the keyword `cve` to specify a CVE. The `cve` keyword is followed by the CVE name (e.g., _firesightabc_).
+_FireREST-CV_ uses the keyword `cve`, followed by the CVE name, to specify a CVE (e.g., _firesightabc_).
 
-<pre>http://scn411/firerest/cv/1/cve/firesightabc/jsonpre>
-Each CVE supports multiple operations. The `json` operation provides access to the FireSight configuration of the CVE:
+<pre>http://scn411/firerest/cv/1/cve/firesightabc/json</pre>
+Folling the CVE name is the CVE operation. The `json` operation provides access to the FireSight configuration of the CVE:
 
 <table>
 <tr><th>HTTP Command</th><th>MIME (encoding)</th><th>CVE Operation</th></tr>
