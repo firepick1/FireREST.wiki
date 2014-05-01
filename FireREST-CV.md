@@ -17,7 +17,7 @@ Each CVE:
 ### REST Camera Selection and Operations
 Although most SBC's will have one camera, some SBC's such as Raspberry Pi Compute Module support two cameras.
 The first segment of a _FireREST-CV_ URL specifies a camera by its index. In most cases, the camera index will be `1`: 
-<pre>http://scn411/firerest/cv/1/...</pre>
+>http://scn411/firerest/**cv/1/**...
 
 The raw image output of the selected camera is available as JPG for efficient bandwidth usage:
 <pre>http://scn411/firerest/cv/1/raw/jpg</pre>
