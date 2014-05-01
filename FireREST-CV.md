@@ -25,7 +25,7 @@ The raw image output of the selected camera is available as JPG for efficient ba
 <tr><th>HTTP</th><th>MIME</th><th>Camera Operation</th></tr>
 <tr>
 <td>GET</td>
-<td>image/jpeg</td>
+<td>&rarr;image/jpeg</td>
 <td>Return raw camera image as lossy but highly compressed JPEG image</td>
 </tr>
 </table>
@@ -36,7 +36,7 @@ The raw image output of the selected camera is also available as PNG, which is l
 <tr><th>HTTP</th><th>MIME</th><th>Camera Operation</th></tr>
 <tr>
 <td>GET</td>
-<td>image/png</td>
+<td>&rarr;image/png</td>
 <td>Return raw camera image as lossless PNG image</td>
 </tr>
 </table>
@@ -47,7 +47,7 @@ Save current camera image. Saved image is available to the CVE FireSight pipelin
 <tr><th>HTTP</th><th>MIME</th><th>Camera Operation</th></tr>
 <tr>
 <td>POST</td>
-<td>in:n/a<br>out:application/json (UTF-8)</td>
+<td>&rarr;application/json (UTF-8)</td>
 <td>Save current camera image as `saved.png`. The returned JSON is undefined. POST'ed data is ignored.</td>
 </tr>
 </table>
@@ -64,17 +64,17 @@ and is used to create new CVE's dynamically using HTTP POST:
 <tr><th>HTTP</th><th>MIME</th><th>CVE Operation</th></tr>
 <tr>
 <td>POST</td>
-<td>in:application/json (UTF-8)<br>out:n/a</td>
+<td>application/json (UTF-8)&rarr;n/a</td>
 <td>Define a new or update an existing CVE FireSight pipeline</td>
 </tr>
 <tr>
 <td>GET</td>
-<td>application/json (UTF-8)</td>
+<td>&rarr;application/json (UTF-8)</td>
 <td>Return the JSON definition of the named FireSight pipeline</td>
 </tr>
 <tr>
 <td>DELETE</td>
-<td>application/json (UTF-8)</td>
+<td>&rarr;n/a</td>
 <td>Delete CVE</td>
 </tr>
 </table>
@@ -86,7 +86,7 @@ The image output of a CVE's FireSight vision recognition pipeline is available a
 <tr><th>HTTP</th><th>MIME</th><th>CVE Operation</th></tr>
 <tr>
 <td>GET</td>
-<td>image/jpeg</td>
+<td>&rarr;image/jpeg</td>
 <td>Return FireSight pipeline output as lossy but highly compressed JPEG image</td>
 </tr>
 </table>
@@ -97,7 +97,7 @@ The image output of a CVE's FireSight vision recognition pipeline is also availa
 <tr><th>HTTP</th><th>MIME</th><th>CVE Operation</th></tr>
 <tr>
 <td>GET</td>
-<td>image/png</td>
+<td>&rarr;image/png</td>
 <td>Return FireSight pipeline output as lossless PNG image</td>
 </tr>
 </table>
@@ -108,7 +108,7 @@ The model output of a CVE's FireSight vision recognition pipeline is provided as
 <tr><th>HTTP</th><th>MIME</th><th>CVE Operation</th></tr>
 <tr>
 <td>GET</td>
-<td>application/json (UTF-8)</td>
+<td>&rarr;application/json (UTF-8)</td>
 <td>Return FireSight pipeline JSON model output</td>
 </tr>
 </table>
