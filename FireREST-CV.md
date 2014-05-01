@@ -15,30 +15,31 @@ Each CVE:
 <img src="FireREST-CV.jpg">
 
 ### REST Camera Selection
-<pre>http://scn411/firerest/cv/1/...</pre>
 The first segment of a _FireREST-CV_ URL specifies a camera. In most cases, the camera index will be `1`. 
 Some SBC's such as Raspberry Pi Compute Module support 2 cameras.
+<pre>http://scn411/firerest/cv/1/...</pre>
 
 ### REST CVE Selection and Configuration
-<pre>http://scn411/firerest/cv/1/cve/firesightabc/...</pre>
 _FireREST-CV_ uses the keyword `cve`, followed by the CVE name, to specify a CVE (e.g., _firesightabc_).
+<pre>http://scn411/firerest/cv/1/cve/firesightabc/...</pre>
 
+Following the CVE name is the CVE operation. The `json` operation provides access to the FireSight configuration of the CVE
+and is used to create new CVE's dynamically using HTTP POST.
 <pre>http://scn411/firerest/cv/1/cve/firesightabc/json</pre>
-Folling the CVE name is the CVE operation. The `json` operation provides access to the FireSight configuration of the CVE:
 
 <table>
-<tr><th>HTTP Command</th><th>MIME (encoding)</th><th>CVE Operation</th></tr>
+<tr><th>HTTP Command<br>(encoding)</th><th>MIME (encoding)</th><th>CVE Operation</th></tr>
 
 <tr>
-<td>POST</td>
-<td>application/json (UTF-8)</td>
-<td>Update or define a FireSight pipeline by name (e.g., _firesightabc_)</td>
+<td>POST (UTF-8)</td>
+<td>application/json</td>
+<td>Define a new or update an existing CVE FireSight pipeline</td>
 </tr>
 
 <tr>
-<td>GET</td>
-<td>application/json (UTF-8)</td>
-<td>Return the JSON definition of the named FireSight pipeline (e.g., _firesightabc_)</td>
+<td>GET (UTF-8)</td>
+<td>application/json</td>
+<td>Return the JSON definition of the named FireSight pipeline</td>
 </tr>
 
 </table>
