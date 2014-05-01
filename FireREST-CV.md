@@ -19,8 +19,8 @@ Although most SBC's will have one camera, some SBC's such as Raspberry Pi Comput
 The first segment of a _FireREST-CV_ URL specifies a camera by its index. In most cases, the camera index will be `1`: 
 <pre>http://scn411/firerest/cv/1/...</pre>
 
-The image output of the selected camera is available as JPG for efficient bandwidth usage:
-<pre>http://scn411/firerest/cv/1/jpg</pre>
+The raw image output of the selected camera is available as JPG for efficient bandwidth usage:
+<pre>http://scn411/firerest/cv/1/raw/jpg</pre>
 <table>
 <tr><th>HTTP</th><th>MIME</th><th>Camera Operation</th></tr>
 <tr>
@@ -30,14 +30,25 @@ The image output of the selected camera is available as JPG for efficient bandwi
 </tr>
 </table>
 
-The image output of the selected camera is available is also available as PNG, which is lossless:
-<pre>http://scn411/firerest/cv/1/png</pre>
+The raw image output of the selected camera is also available as PNG, which is lossless:
+<pre>http://scn411/firerest/cv/1/raw/png</pre>
 <table>
 <tr><th>HTTP</th><th>MIME</th><th>Camera Operation</th></tr>
 <tr>
 <td>GET</td>
 <td>image/png</td>
 <td>Return raw camera image as lossless PNG image</td>
+</tr>
+</table>
+
+Save current camera image. Saved image is available to the CVE FireSight pipeline as `saved.png`:
+<pre>http://scn411/firerest/cv/1/save</pre>
+<table>
+<tr><th>HTTP</th><th>MIME</th><th>Camera Operation</th></tr>
+<tr>
+<td>GET</td>
+<td>application/json (UTF-8)</td>
+<td>Save current camera image as `saved.png`. The returned JSON is undefined.</td>
 </tr>
 </table>
 
@@ -60,6 +71,11 @@ and is used to create new CVE's dynamically using HTTP POST:
 <td>GET</td>
 <td>application/json (UTF-8)</td>
 <td>Return the JSON definition of the named FireSight pipeline</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td>application/json (UTF-8)</td>
+<td>Delete CVE</td>
 </tr>
 </table>
 
