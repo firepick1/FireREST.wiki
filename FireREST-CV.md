@@ -46,7 +46,7 @@ and is used to create new CVE's dynamically using HTTP POST:
 
 ### REST CVE Vision Recognition
 The image output of a CVE's FireSight vision recognition pipeline is available as JPG for efficient bandwidth usage:
-<pre>http://scn411/firerest/cv/1/cve/firesightabc/jpg<pre>
+<pre>http://scn411/firerest/cv/1/cve/firesightabc/jpg</pre>
 <table>
 <tr><th>HTTP Command<br>(encoding)</th><th>MIME (encoding)</th><th>CVE Operation</th></tr>
 <tr>
@@ -57,7 +57,7 @@ The image output of a CVE's FireSight vision recognition pipeline is available a
 </table>
 
 The image output of a CVE's FireSight vision recognition pipeline is also available as PNG, which is lossless:
-<pre>http://scn411/firerest/cv/1/cve/firesightabc/png<pre>
+<pre>http://scn411/firerest/cv/1/cve/firesightabc/png</pre>
 <table>
 <tr><th>HTTP Command<br>(encoding)</th><th>MIME (encoding)</th><th>CVE Operation</th></tr>
 <tr>
@@ -68,7 +68,7 @@ The image output of a CVE's FireSight vision recognition pipeline is also availa
 </table>
 
 The model output of a CVE's FireSight vision recognition pipeline is provided as JSON:
-<pre>http://scn411/firerest/cv/1/cve/firesightabc/model<pre>
+<pre>http://scn411/firerest/cv/1/cve/firesightabc/model</pre>
 <table>
 <tr><th>HTTP Command<br>(encoding)</th><th>MIME (encoding)</th><th>CVE Operation</th></tr>
 <tr>
