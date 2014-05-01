@@ -85,4 +85,3 @@ _FireREST_ is a [REST](http://en.wikipedia.org/wiki/Representational_state_trans
 </path>
 </g>
 </svg>
-
