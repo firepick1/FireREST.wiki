@@ -17,10 +17,10 @@ Each CVE:
 ### REST Camera Selection and Operations
 Although most SBC's will have one camera, some SBC's such as Raspberry Pi Compute Module support two cameras.
 The first segment of a _FireREST-CV_ URL specifies a camera by its index. In most cases, the camera index will be `1`: 
->http://scn411/firerest/**cv/1/**...
+>http://scn411/firerest/cv/1/...
 
 The raw image output of the selected camera is available as JPG for efficient bandwidth usage:
->http://scn411/firerest/cv/1**/raw/jpg**&nbsp;
+>http://scn411/firerest/cv/1/raw/jpg
 <table>
 <tr><th>HTTP</th><th>MIME</th><th>Camera Operation</th></tr>
 <tr>
@@ -31,7 +31,7 @@ The raw image output of the selected camera is available as JPG for efficient ba
 </table>
 
 The raw image output of the selected camera is also available as PNG, which is lossless:
->http://scn411/firerest/cv/1**/raw/png**&nbsp;
+>http://scn411/firerest/cv/1/raw/png
 <table>
 <tr><th>HTTP</th><th>MIME</th><th>Camera Operation</th></tr>
 <tr>
@@ -42,7 +42,7 @@ The raw image output of the selected camera is also available as PNG, which is l
 </table>
 
 Save current camera image. Saved image is available to the CVE FireSight pipeline as `saved.png`:
->http://scn411/firerest/cv/1**/save**&nbsp;
+>http://scn411/firerest/cv/1/save
 <table>
 <tr><th>HTTP</th><th>MIME</th><th>Camera Operation</th></tr>
 <tr>
@@ -54,11 +54,11 @@ Save current camera image. Saved image is available to the CVE FireSight pipelin
 
 ### REST CVE Selection and Configuration
 The keyword `cve`, followed by the CVE name (e.g., _cveabc_), specifies a CVE:
->http://scn411/firerest/cv/1**/cve/cveabc**/...
+>http://scn411/firerest/cv/1/cve/cveabc/...
 
 Following the CVE name is the CVE operation. The `json` operation provides access to the FireSight configuration of the CVE
 and is used to create new CVE's dynamically using HTTP POST:
->http://scn411/firerest/cv/1/cve/cveabc**/json**&nbsp;
+>http://scn411/firerest/cv/1/cve/cveabc/json
 <table>
 <tr><th>HTTP</th><th>MIME</th><th>CVE Operation</th></tr>
 <tr>
@@ -80,7 +80,7 @@ and is used to create new CVE's dynamically using HTTP POST:
 
 ### REST CVE Vision Recognition
 The image output of a CVE's FireSight vision recognition pipeline is available as JPG for efficient bandwidth usage:
->http://scn411/firerest/cv/1/cve/cveabc**/jpg**&nbsp;
+>http://scn411/firerest/cv/1/cve/cveabc/jpg
 <table>
 <tr><th>HTTP</th><th>MIME</th><th>CVE Operation</th></tr>
 <tr>
@@ -91,7 +91,7 @@ The image output of a CVE's FireSight vision recognition pipeline is available a
 </table>
 
 The image output of a CVE's FireSight vision recognition pipeline is also available as PNG, which is lossless:
->http://scn411/firerest/cv/1/cve/cveabc**/png**&nbsp;
+>http://scn411/firerest/cv/1/cve/cveabc/png
 <table>
 <tr><th>HTTP</th><th>MIME</th><th>CVE Operation</th></tr>
 <tr>
@@ -102,7 +102,7 @@ The image output of a CVE's FireSight vision recognition pipeline is also availa
 </table>
 
 The model output of a CVE's FireSight vision recognition pipeline is provided as JSON:
->http://scn411/firerest/cv/1/cve/cveabc**/model**&nbsp;
+>http://scn411/firerest/cv/1/cve/cveabc/model
 <table>
 <tr><th>HTTP</th><th>MIME</th><th>CVE Operation</th></tr>
 <tr>
