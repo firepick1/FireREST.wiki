@@ -14,20 +14,20 @@ Each CVE:
  
 <img src="FireREST-CV.jpg">
 
-### REST API Camera Selection
+### REST Camera Selection
 <pre>http://scn411/firerest/cv/1/...</pre>
 The first segment of a _FireREST-CV_ URL specifies a camera. In most cases, the camera index will be `1`. 
 Some SBC's such as Raspberry Pi Compute Module support 2 cameras.
 
-### REST API CVE Selection and Configuration
+### REST CVE Selection and Configuration
 <pre>http://scn411/firerest/cv/1/cve/firesightabc/...</pre>
-To the right of the camera index, a _FireREST-CV_ URL has the keyword `cve`, which is followed by the CVE name.
+_FireREST-CV_ uses the keyword `cve` to specify a CVE. The `cve` keyword is followed by the CVE name (e.g., _firesightabc_).
 
 <pre>http://scn411/firerest/cv/1/cve/firesightabc/jsonpre>
-A CVE supports multiple operations. The `json` operation provides access to the FireSight configuration of a CVE:
+Each CVE supports multiple operations. The `json` operation provides access to the FireSight configuration of the CVE:
 
 <table>
-<tr> <th><th>HTTP Command</th><th>MIME (encoding)</th><th>CVE Operation</th></tr> </tr>
+<tr><th>HTTP Command</th><th>MIME (encoding)</th><th>CVE Operation</th></tr>
 
 <tr>
 <td>POST</td>
