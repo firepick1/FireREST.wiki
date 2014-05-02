@@ -48,8 +48,8 @@ Each computer vision endpoint:
 The keyword `cve`, followed by the CVE name (e.g., _cveabc_), specifies a CVE:
 >http://scn411/firerest/cv/1/cve/cveabc/...
 
-Following the CVE name is the CVE operation. The `json` operation provides access to the FireSight configuration of the CVE
-and is used to create new CVE's dynamically using HTTP POST:
+Following the CVE name is the CVE operation. The `json` operation provides access to the FireSight configuration of the CVE.
+The `json` operation can also create new CVE's dynamically using HTTP POST unless method is not allowed (HTTP 405):
 >http://scn411/firerest/cv/1/cve/cveabc/json
 <table>
 <tr><th>HTTP</th><th>MIME</th><th>CVE Operation</th></tr>
