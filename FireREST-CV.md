@@ -69,6 +69,17 @@ FireSight pipeline definition of the CVE is accessed using:
 </table>
 
 ### REST CVE Vision Recognition
+The latest CVE pipeline image output is cached for operator monitoring.
+>http://scn411/firerest/cv/1/cve/pipeline.jpg
+<table>
+<tr><th>HTTP</th><th>MIME</th><th>CVE Operation</th></tr>
+<tr>
+<td>GET</td>
+<td>&rarr;image/jpeg</td>
+<td>Latest pipeline image output from any CVE on the smart camera node (or HTTP 500)</td>
+</tr>
+</table>
+
 The current image output of a CVE's FireSight vision recognition pipeline is available as JPG for efficient bandwidth usage:
 >http://scn411/firerest/cv/1/cve/cveabc/pipeline.jpg
 <table>
@@ -76,7 +87,7 @@ The current image output of a CVE's FireSight vision recognition pipeline is ava
 <tr>
 <td>GET</td>
 <td>&rarr;image/jpeg</td>
-<td>Return current FireSight pipeline output as lossy but highly compressed JPEG image (or HTTP 404, 500)</td>
+<td>Process current camera image and return FireSight pipeline output as lossy but highly compressed JPEG image (or HTTP 404, 500)</td>
 </tr>
 </table>
 
@@ -87,7 +98,7 @@ The current image output of a CVE's FireSight vision recognition pipeline is als
 <tr>
 <td>GET</td>
 <td>&rarr;image/png</td>
-<td>Return current FireSight pipeline output as lossless PNG image (or HTTP 404, 500)</td>
+<td>Process current camera image and return FireSight pipeline output as lossless PNG image (or HTTP 404, 500)</td>
 </tr>
 </table>
 
@@ -98,7 +109,7 @@ The model output of a CVE's FireSight vision recognition pipeline is provided as
 <tr>
 <td>GET</td>
 <td>&rarr;application/json (UTF-8)</td>
-<td>Return FireSight pipeline JSON model output (or HTTP 404, 500)</td>
+<td>Process the current camera image and return FireSight pipeline JSON model output (or HTTP 404, 500)</td>
 </tr>
 </table>
 
