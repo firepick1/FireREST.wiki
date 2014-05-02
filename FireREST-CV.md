@@ -50,12 +50,12 @@ Following the CVE name is the path segment that specifies the CVE operation. In 
 FireSight pipeline definition of the CVE is accessed using:
 >http://scn411/firerest/cv/1/cve/cveabc/firesight.json
 <table>
+<tr><th>HTTP</th><th>MIME</th><th>CVE Operation</th></tr>
 <tr>
 <td>GET</td>
 <td>&rarr;application/json (UTF-8)</td>
 <td>Return the JSON definition of the named FireSight pipeline (or HTTP 404)</td>
 </tr>
-<tr><th>HTTP</th><th>MIME</th><th>CVE Operation</th></tr>
 <tr>
 <td>POST</td>
 <td>application/json (UTF-8)&rarr;n/a</td>
