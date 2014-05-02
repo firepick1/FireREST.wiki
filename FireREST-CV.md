@@ -56,17 +56,17 @@ The `json` operation can also create new CVE's dynamically using HTTP POST unles
 <tr>
 <td>POST</td>
 <td>application/json (UTF-8)&rarr;n/a</td>
-<td>Define a new or update an existing CVE FireSight pipeline</td>
+<td>Define a new or update an existing CVE FireSight pipeline (or HTTP 404, 405)</td>
 </tr>
 <tr>
 <td>GET</td>
 <td>&rarr;application/json (UTF-8)</td>
-<td>Return the JSON definition of the named FireSight pipeline</td>
+<td>Return the JSON definition of the named FireSight pipeline (or HTTP 404)</td>
 </tr>
 <tr>
 <td>DELETE</td>
 <td>&rarr;n/a</td>
-<td>Delete CVE</td>
+<td>Delete CVE (or HTTP 404, 405)</td>
 </tr>
 </table>
 
@@ -78,7 +78,7 @@ The image output of a CVE's FireSight vision recognition pipeline is available a
 <tr>
 <td>GET</td>
 <td>&rarr;image/jpeg</td>
-<td>Return FireSight pipeline output as lossy but highly compressed JPEG image</td>
+<td>Return FireSight pipeline output as lossy but highly compressed JPEG image (or HTTP 404, 500)</td>
 </tr>
 </table>
 
@@ -89,7 +89,7 @@ The image output of a CVE's FireSight vision recognition pipeline is also availa
 <tr>
 <td>GET</td>
 <td>&rarr;image/png</td>
-<td>Return FireSight pipeline output as lossless PNG image</td>
+<td>Return FireSight pipeline output as lossless PNG image (or HTTP 404, 500)</td>
 </tr>
 </table>
 
@@ -100,7 +100,7 @@ The model output of a CVE's FireSight vision recognition pipeline is provided as
 <tr>
 <td>GET</td>
 <td>&rarr;application/json (UTF-8)</td>
-<td>Return FireSight pipeline JSON model output</td>
+<td>Return FireSight pipeline JSON model output (or HTTP 404, 500)</td>
 </tr>
 </table>
 
@@ -111,7 +111,7 @@ Save current camera image. Saved image is available to the CVE FireSight pipelin
 <tr>
 <td>POST</td>
 <td>n/a&rarr;n/a</td>
-<td>Save current camera image as `saved.png`.</td>
+<td>Save current camera image as `saved.png`. (or HTTP 404, 405, 500)</td>
 </tr>
 </table>
 
@@ -120,9 +120,9 @@ Return saved camera image:
 <table>
 <tr><th>HTTP</th><th>MIME</th><th>Camera Operation</th></tr>
 <tr>
-<td>POST</td>
+<td>GET</td>
 <td>&rarr;image/png</td>
-<td>Return saved image</td>
+<td>Return saved image (or HTTP 404 Not Found)</td>
 </tr>
 </table>
 
