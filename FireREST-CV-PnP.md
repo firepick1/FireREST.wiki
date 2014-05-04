@@ -8,16 +8,15 @@ Calculate the offset between the current camera image and a saved image.
 <table>
 <tr> <th>File</th><th>HTTP</th><th>Function</th> </tr>
 <tr>
-<th>model.json</th><th>GET</th>
+<th>model.json</th><td>GET</td>
 <td>Return JSON model containing <a href="https://github.com/firepick1/FireSight/wiki/op-calcOffset">calcOffset stage model</a>. </td>
 </tr>
 <tr>
-<th>pipeline.json</th><th>GET</th>
-<th>cve/calc-offset/pipeline.json(GET)</th>
+<th>pipeline.json</th><td>GET</td>
 <td>Return FireSight JSON pipeline specification</td>
 </tr>
 <tr>
-<th>save.json</th><th>GET</th>
+<th>save.json</th><td>GET</td>
 <td>Save camera image for later comparison</td>
 </tr>
 </table>
