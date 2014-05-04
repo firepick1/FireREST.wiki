@@ -24,7 +24,7 @@ _Example:_ http://scn411/firerest/cv/1/calc-offset/model.json
 </tr>
 </table>
 
-#### Locate part in image by conparison with saved background
+#### Locate part by comparing current camera image with saved background
 The **locate-part** CVE calculates the RotatedRect for the minimum area rectangle of the part shown in the current camera image.
 The part is detecte by subtracting a previously saved background image.
 
