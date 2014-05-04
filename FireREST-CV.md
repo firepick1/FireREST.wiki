@@ -92,18 +92,20 @@ The model output of a CVE's FireSight vision recognition pipeline is provided as
 </tr>
 </table>
 
+
+>_Example: http://scn411/firerest/cv/1/cve/cveabc/[[save.json]]
+<table>
+<tr><th>CVE Operation</th><th>Description</th></tr>
+<tr>
+<th>[[save.json]]</th>
+<td>
 Save current camera image for later use only by the given CVE. 
 CVE's have individual image storage, which is useful for FireSight pipelines that
 compare current and prior camera images. 
->http://scn411/firerest/cv/1/cve/cveabc/[[save.json]]
-<table>
-<tr><th>HTTP</th><th>MIME</th><th>Camera Operation</th></tr>
-<tr>
-<td>GET</td>
-<td>&rarr;application/json</td>
-<td>Save current camera image as `saved.png`. (or HTTP 404, 405, 500)</td>
+</td>
 </tr>
 </table>
+
 
 Return saved camera image:
 >http://scn411/firerest/cv/1/cve/cveabc/saved.png

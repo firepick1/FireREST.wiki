@@ -9,5 +9,5 @@ _Example:_ http://svn411/firerest/cv/1/cve/calc-offset/saved.png
 * **input:** n/a
 * **output:** image/png
 * **parameters:** n/a
-
+* **status: 404" Unknown CVE; image never saved
 
