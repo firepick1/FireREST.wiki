@@ -99,7 +99,7 @@ compare current and prior camera images.
 <tr><th>HTTP</th><th>MIME</th><th>Camera Operation</th></tr>
 <tr>
 <td>GET</td>
-<td>&rarr;applicaiton/json</td>
+<td>&rarr;application/json</td>
 <td>Save current camera image as `saved.png`. (or HTTP 404, 405, 500)</td>
 </tr>
 </table>
