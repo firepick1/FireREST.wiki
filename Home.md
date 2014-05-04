@@ -1,4 +1,6 @@
-Welcome to the FireREST wiki!
+Welcome to the FireREST(TM) wiki!
+
+FireREST(TM) is an open-source REST protocol for computer aided manufacturing.
 
 #### Computer Vision REST API
 * [[FireREST-CV]] Overview
