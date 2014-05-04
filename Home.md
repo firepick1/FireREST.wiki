@@ -1,3 +1,8 @@
 Welcome to the FireREST wiki!
 
-* [[FireREST-CV]] Computer Vision REST API
+### Computer Vision REST API
+* [[FireREST-CV]] Overview
+* [[FireREST-CV-PNP]] Pick and Place Vision
+
+### CNC Model Synchronization
+
