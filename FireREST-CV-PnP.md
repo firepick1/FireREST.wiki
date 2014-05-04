@@ -4,21 +4,42 @@ Given paths assume a path prefix that specifies a camera (e.g., `http://scn411/f
 
 
 #### Calculate image offset
-The **calc-offset** CVE calculates the offset between the current camera image and a saved image.
+The **calc-offset** CVE calculates the offset between the current camera image and a saved image. 
+Example:
+> http://scn411/firerest/cv/1/calc-offset/model.json
 <table>
-<tr> <th>cve/calc-offset/</th><th>HTTP</th><th>Function</th> </tr>
+<tr> <th>File</th><th>HTTP</th><th>Function</th> </tr>
 <tr>
 <th>model.json</th><td>GET</td>
 <td>Return JSON model containing <a href="https://github.com/firepick1/FireSight/wiki/op-calcOffset">calcOffset stage model</a>. </td>
 </tr>
 <tr>
-<th>pipeline.json</th><td>GET</td>
-<td>Return FireSight JSON pipeline specification</td>
-</tr>
-<tr>
 <th>save.json</th><td>GET</td>
 <td>Save camera image for later comparison</td>
 </tr>
+<tr>
+<th>pipeline.json</th><td>GET</td>
+<td>Return FireSight JSON pipeline specification</td>
+</tr>
 </table>
 
-#### cve/locate-part
+#### Locate part in image by conparison with saved background
+The **locate-part** CVE calculates the RotatedRect for the minimum area rectangle of the part shown in the current camera image.
+The part is detecte by subtracting a previously saved background image.
+Example:
+> http://scn411/firerest/cv/1/locate-part/model.json
+<table>
+<tr> <th>File</th><th>HTTP</th><th>Function</th> </tr>
+<tr>
+<th>model.json</th><td>GET</td>
+<td>Return JSON model containing <a href="https://github.com/firepick1/FireSight/wiki/op-minAreaRect">minAreaRect stage model</a>. </td>
+</tr>
+<tr>
+<th>save.json</th><td>GET</td>
+<td>Save camera image as a background for later comparison</td>
+</tr>
+<tr>
+<th>pipeline.json</th><td>GET</td>
+<td>Return FireSight JSON pipeline specification</td>
+</tr>
+</table>
