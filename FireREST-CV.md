@@ -25,17 +25,6 @@ The raw image output of the selected camera is available as JPG for efficient ba
 </tr>
 </table>
 
-The raw image output of the selected camera is also available as PNG, which is lossless:
->http://scn411/firerest/cv/1/image.png
-<table>
-<tr><th>HTTP</th><th>MIME</th><th>Camera Operation</th></tr>
-<tr>
-<td>GET</td>
-<td>&rarr;image/png</td>
-<td>Return raw camera image as lossless PNG image</td>
-</tr>
-</table>
-
 ### REST CVE Selection and Configuration
 Each computer vision endpoint:
 
@@ -88,17 +77,6 @@ The current image output of a CVE's FireSight vision recognition pipeline is ava
 <td>GET</td>
 <td>&rarr;image/jpeg</td>
 <td>Process current camera image and return FireSight pipeline output as lossy but highly compressed JPEG image (or HTTP 404, 500)</td>
-</tr>
-</table>
-
-The current image output of a CVE's FireSight vision recognition pipeline is also available as PNG, which is lossless:
->http://scn411/firerest/cv/1/cve/cveabc/pipeline.png
-<table>
-<tr><th>HTTP</th><th>MIME</th><th>CVE Operation</th></tr>
-<tr>
-<td>GET</td>
-<td>&rarr;image/png</td>
-<td>Process current camera image and return FireSight pipeline output as lossless PNG image (or HTTP 404, 500)</td>
 </tr>
 </table>
 
