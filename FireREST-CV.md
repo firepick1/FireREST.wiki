@@ -128,3 +128,5 @@ Server implementations can use standard CGI to invoke the FireSight
 executable. This will be quick to implement but will generally not be as performant as an implementation
 which can keep software modules and data in memory. 
 
+### See Also
+* [[FireREST-CV-PnP]] Pick-and-place CVEs
