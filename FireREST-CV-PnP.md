@@ -1,7 +1,6 @@
 #### Pick and Place Computer Vision Endpoints
-The CVEs used for pick-and-place operations are defined here.
+Each [[CVE]] used for pick-and-place operations is defined here.
 Given paths assume a path prefix that specifies a camera (e.g., `http://scn411/firerest/cv/1/`)
-
 
 #### Calculate image offset
 The **calc-offset** CVE calculates the offset between the current camera image and a saved image. 
