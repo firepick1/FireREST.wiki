@@ -1,3 +1,5 @@
+<img src="FireREST.png">
+
 Welcome to the FireREST(TM) wiki!
 
 FireREST(TM) is an open-source REST protocol for computer aided manufacturing.
