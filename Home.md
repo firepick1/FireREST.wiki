@@ -1,4 +1,4 @@
-<img src="FireREST.png">
+<img src="https://raw.githubusercontent.com/wiki/firepick1/FireREST/FireREST.png">
 
 Welcome to the FireREST(TM) wiki!
 
