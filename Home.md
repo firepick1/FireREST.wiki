@@ -2,7 +2,7 @@
 
 Welcome to the FireREST(TM) wiki!
 
-FireREST(TM) is an open-source REST protocol for computer aided manufacturing.
+FireREST(TM) is an [open-source](https://github.com/firepick1/FireREST/blob/master/LICENSE) REST protocol for computer aided manufacturing.
 
 #### Computer Vision REST API
 * [[FireREST-CV]] Overview
