@@ -5,20 +5,21 @@ Given paths assume a path prefix that specifies a camera (e.g., `http://scn411/f
 
 #### Calculate image offset
 The **calc-offset** CVE calculates the offset between the current camera image and a saved image. 
-Example:
-> http://scn411/firerest/cv/1/calc-offset/model.json
+
+**Example:** http://scn411/firerest/cv/1/calc-offset/model.json
+
 <table>
 <tr> <th>File</th><th>HTTP</th><th>Function</th> </tr>
 <tr>
-<th>model.json</th><td>GET</td>
+<td>model.json</td><td>GET</td>
 <td>Return JSON model containing <a href="https://github.com/firepick1/FireSight/wiki/op-calcOffset">calcOffset stage model</a>. </td>
 </tr>
 <tr>
-<th>save.json</th><td>GET</td>
+<td>save.json</td><td>GET</td>
 <td>Save camera image for later comparison</td>
 </tr>
 <tr>
-<th>pipeline.json</th><td>GET</td>
+<td>pipeline.json</td><td>GET</td>
 <td>Return FireSight JSON pipeline specification</td>
 </tr>
 </table>
@@ -31,15 +32,15 @@ Example:
 <table>
 <tr> <th>File</th><th>HTTP</th><th>Function</th> </tr>
 <tr>
-<th>model.json</th><td>GET</td>
+<td>model.json</td><td>GET</td>
 <td>Return JSON model containing <a href="https://github.com/firepick1/FireSight/wiki/op-minAreaRect">minAreaRect stage model</a>. </td>
 </tr>
 <tr>
-<th>save.json</th><td>GET</td>
+<td>save.json</td><td>GET</td>
 <td>Save camera image as a background for later comparison</td>
 </tr>
 <tr>
-<th>pipeline.json</th><td>GET</td>
+<td>pipeline.json</td><td>GET</td>
 <td>Return FireSight JSON pipeline specification</td>
 </tr>
 </table>
