@@ -9,7 +9,7 @@ having REST commands for that use case.
 
 <img src="FireREST-CV.jpg">
 
-### REST Camera Selection and Operations
+#### REST Camera Selection and Operations
 Although most SBC's will have one camera, some SBC's such as Raspberry Pi Compute Module support two cameras.
 The first segment of a _FireREST-CV_ URL specifies a camera by its index. In most cases, the camera index will be `1`: 
 >http://scn411/firerest/cv/1/...
@@ -25,7 +25,7 @@ The raw image output of the selected camera is available as JPG for efficient ba
 </tr>
 </table>
 
-### REST CVE Selection and Configuration
+#### REST CVE Selection and Configuration
 Each computer vision endpoint:
 
 1. is defined by a [FireSight](https://github.com/firepick1/FireSight/wiki) JSON vision recognition pipeline
@@ -57,7 +57,7 @@ FireSight pipeline definition of the CVE is accessed using:
 </tr>
 </table>
 
-### REST CVE Vision Recognition
+#### REST CVE Vision Recognition
 The latest CVE pipeline image output is cached for operator monitoring.
 >http://scn411/firerest/cv/1/cve/pipeline.jpg
 <table>
@@ -115,7 +115,7 @@ Return saved camera image:
 </tr>
 </table>
 
-### Implementation Strategy
+#### Implementation Strategy
 The FireREST-CV REST protocol can be implemented in stages. The first provides basic functionality. The rest 
 can be implemented later as needed:
 
@@ -128,5 +128,5 @@ Server implementations can use standard CGI to invoke the FireSight
 executable. This will be quick to implement but will generally not be as performant as an implementation
 which can keep software modules and data in memory. 
 
-### See Also
+#### See Also
 * [[FireREST-CV-PnP]] Pick-and-place CVEs
