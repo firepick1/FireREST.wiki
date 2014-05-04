@@ -3,8 +3,8 @@ The CVEs used for pick-and-place operations are defined here.
 Given paths assume a path prefix that specifies a camera (e.g., `http://scn411/firerest/cv/1/`)
 
 
-#### cve/calc-offset/...
-Calculate the offset between the current camera image and a saved image.
+#### Calculate image offset
+The **calc-offset** CVE calculates the offset between the current camera image and a saved image.
 <table>
 <tr> <th>cve/calc-offset/</th><th>HTTP</th><th>Function</th> </tr>
 <tr>
