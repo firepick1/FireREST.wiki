@@ -1,4 +1,7 @@
-#### Save current camera image [[saved.png]] for CVE
+#### CVE Operation
+Saves current camera image as [[saved.png]] for later use by the CVE.
+Returns JSON model with information about the saved image.
+
 _Example:_ http://svn411/firerest/cv/1/cve/calc-offset/save.json
 
 #### HTTP 
