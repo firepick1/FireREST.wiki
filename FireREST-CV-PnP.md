@@ -6,7 +6,7 @@ Given paths assume a path prefix that specifies a camera (e.g., `http://scn411/f
 #### Calculate image offset
 The **calc-offset** CVE calculates the offset between the current camera image and a saved image. 
 
-**Example:** http://scn411/firerest/cv/1/calc-offset/model.json
+_Example:_ http://scn411/firerest/cv/1/calc-offset/model.json
 
 <table>
 <tr> <th>File</th><th>HTTP</th><th>Function</th> </tr>
@@ -27,8 +27,9 @@ The **calc-offset** CVE calculates the offset between the current camera image a
 #### Locate part in image by conparison with saved background
 The **locate-part** CVE calculates the RotatedRect for the minimum area rectangle of the part shown in the current camera image.
 The part is detecte by subtracting a previously saved background image.
-Example:
-> http://scn411/firerest/cv/1/locate-part/model.json
+
+_Example:_ http://scn411/firerest/cv/1/locate-part/model.json
+
 <table>
 <tr> <th>File</th><th>HTTP</th><th>Function</th> </tr>
 <tr>
