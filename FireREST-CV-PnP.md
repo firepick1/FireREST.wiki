@@ -3,10 +3,10 @@ The CVEs used for pick-and-place operations are defined here.
 Given paths assume a path prefix that specifies a camera (e.g., `http://scn411/firerest/cv/1/`)
 
 
-#### cve/calc-offset/`(file)`
+#### cve/calc-offset/`file`
 Calculate the offset between the current camera image and a saved image.
 <table>
-<tr> <th>(file)</th><th>HTTP</th><th>Function</th> </tr>
+<tr> <th>file</th><th>HTTP</th><th>Function</th> </tr>
 <tr>
 <th>model.json</th><td>GET</td>
 <td>Return JSON model containing <a href="https://github.com/firepick1/FireSight/wiki/op-calcOffset">calcOffset stage model</a>. </td>
