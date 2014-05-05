@@ -8,5 +8,5 @@ This CVE Operation is available at multiple levels:
 
 ### HTTP GET
 * **output:** image/jpeg
-* **status: 404" Unknown CVE; pipeline never processed
+* **status 404:** Unknown CVE; pipeline never processed
 

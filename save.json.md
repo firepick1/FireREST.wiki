@@ -6,8 +6,8 @@ Returns JSON model with information about the saved image.
 
 ### HTTP GET
 * **output:** application/json
-* **status: 404" Unknown CVE
-* **status: 500" Internal application error
+* **status 404** Unknown CVE
+* **status 500** Internal application error
 
 ### JSON Output
 The returned JSON provides information about the saved camera image:
