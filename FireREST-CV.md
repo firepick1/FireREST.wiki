@@ -16,27 +16,39 @@ The first segment of a _FireREST-CV_ URL specifies a camera by its index. In mos
 
 * _Example:_ http://scn411/firerest/cv/1/...
 
-Each camera has individual resources:
+Each camera has dedicated resources:
 <table> <tr><th>Resource</th><th>Camera Operation</th></tr>
 <tr><th>[[camera.jpg]]</th> <td>Return current camera image.</td></tr>
 </table>
 
-Although not required, cameras will normally have one or more computer vision endpoints (CVEs).
+Although not required, cameras will normally have one or more computer vision endpoints.
 
 ### REST Camera Computer Vision Endpoints
-Each computer vision endpoint (CVE) is designed a particular use case. The CVE:
+Each CVE handles a particular computer vision use case. For example, to locate a part, we might 
+issue a REST call such as:
 
-1. is defined by a [FireSight](https://github.com/firepick1/FireSight/wiki) JSON vision recognition pipeline
-1. has access to the current image of its camera 
-1. can store the current image of its camera for later comparison
- 
-The CVE name (e.g., _calc-offset_) follows the `cve` keyword in the REST path directly after the camera specification:
+* _Example:_ http://scn411/firerest/cv/1/cve/locate-part/process.json
 
-* _Example:_ http://scn411/firerest/cv/1/cve/calc-offset/...
+The CVE processes the current camera image and returns the part location and orientation:
+<pre>
+{
+  ...
+  "part":{
+    "rects":[
+      {
+        "x":62.514705657958984,
+        "y":127.30883026123047,
+        "width":43.560646057128906,
+        "height":27.268278121948242,
+        "angle":-59.036239624023438
+      }
+    ],
+    "points":796
+  },
+  ...
+}
+</pre>
 
-The CVE resource follows the CVE name:
-
-* _Example:_ http://scn411/firerest/cv/1/cve/calc-offset/firesight.json
 
 ### REST CVE Resources
 Each CVE provides the following vision recognition resources:
