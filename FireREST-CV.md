@@ -15,80 +15,37 @@ Although most SBC's will have one camera, some SBC's such as Raspberry Pi Comput
 The first segment of a _FireREST-CV_ URL specifies a camera by its index. In most cases, the camera index will be `1`: 
 >http://scn411/firerest/cv/1/...
 
-The raw image output of the selected camera is available as JPG for efficient bandwidth usage:
->http://scn411/firerest/cv/1/image.jpg
-<table>
-<tr><th>HTTP</th><th>MIME</th><th>Camera Operation</th></tr>
-<tr>
-<td>GET</td>
-<td>&rarr;image/jpeg</td>
-<td>Return raw camera image as lossy but highly compressed JPEG image</td>
-</tr>
+Each camera has individual resources:
+<table> <tr><th>Resource</th><th>Camera Operation</th></tr>
+<tr><th>[[camera.jpg]]</th> <td>Return current camera image.</td></tr>
 </table>
 
-#### REST CVE Selection and Configuration
-Each computer vision endpoint:
+Although not required, cameras will normally have one or more computer vision endpoints (CVEs).
+
+#### REST Camera Computer Vision Endpoints
+Each computer vision endpoint (CVE) is designed a particular use case. The CVE:
 
 1. is defined by a [FireSight](https://github.com/firepick1/FireSight/wiki) JSON vision recognition pipeline
 1. has access to the current image of its camera 
 1. can store the current image of its camera for later comparison
  
-The keyword `cve`, followed by the CVE name (e.g., _cveabc_), specifies a CVE:
->http://scn411/firerest/cv/1/cve/cveabc/...
+The CVE name (e.g., _calc-offset_) follows the `cve` keyword in the REST path directly after the camera specification:
+_Example:_ http://scn411/firerest/cv/1/cve/calc-offset/...
 
-Following the CVE name is the path segment that specifies the CVE operation. In particular, the
-FireSight pipeline definition of the CVE is accessed using:
->http://scn411/firerest/cv/1/cve/cveabc/firesight.json
-<table>
-<tr><th>HTTP</th><th>MIME</th><th>CVE Operation</th></tr>
-<tr>
-<td>GET</td>
-<td>&rarr;application/json (UTF-8)</td>
-<td>Return the JSON definition of the named FireSight pipeline (or HTTP 404)</td>
-</tr>
-<tr>
-<td>POST</td>
-<td>application/json (UTF-8)&rarr;n/a</td>
-<td>Define a new CVE or update an existing CVE with the provided FireSight pipeline (or HTTP 404, 405)</td>
-</tr>
-<tr>
-<td>DELETE</td>
-<td>&rarr;n/a</td>
-<td>Delete CVE (or HTTP 404, 405)</td>
-</tr>
-</table>
+The CVE resource follows the CVE name:
+_Example:_ http://scn411/firerest/cv/1/cve/calc-offset/firesight.json
 
-#### REST CVE Vision Recognition
-
-<table>
-<tr><th>CVE</th><th>Operation</th></tr>
-
-<tr> <th>[[model.json]]</th>
-<td>
-FireSight JSON pipeline that implements a vision recognition use case.
-</td>
-</tr>
-
-<tr> <th>[[save.json]]</th>
-<td>
-Save current camera image for later use only by the given CVE. 
-CVE's have individual image storage, which is useful for FireSight pipelines that
-compare current and prior camera images. 
-</td>
-</tr>
-
-<tr> <th>[[saved.png]]</th>
-<td>
-Return saved camera image.
-</td>
-</tr>
-
-<tr> <th>[[pipeline.jpg]]</th>
-<td>
-Return pipeline image from last pipeline invocationg triggered by [[save.json]].
-</td>
-</tr>
-
+#### REST CVE Resources
+Each CVE provides the following vision recognition resources:
+<table> <tr><th>Resource</th><th>CVE Operation</th></tr>
+<tr><th>[[process.json]]</th> <td>Process the current camera image and return the resulting JSON data model.</td></tr>
+<tr><th>[[firesight.json]]</th> <td>Return/update FireSight JSON pipeline that implements a vision recognition use case.</td></tr>
+<tr><th>[[save.json]]</th> 
+  <td>Save current camera image for later use only by the given CVE.  
+  CVE's have individual image storage, which is useful for 
+  FireSight pipelines that compare current and prior camera images.</td></tr>
+<tr><th>[[saved.png]]</th> <td> Return saved camera image.</td></tr>
+<tr><th>[[output.jpg]]</th> <td> Return pipeline image from last pipeline invocationg triggered by [[save.json]].</td></tr>
 </table>
 
 #### Implementation Strategy
