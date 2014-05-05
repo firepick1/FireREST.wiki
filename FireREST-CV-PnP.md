@@ -11,7 +11,7 @@ The processed computer vision data model is defined by
 * _Example:_ http://scn411/firerest/cv/1/cve/calc-offset/[[process.json]]
 
 ### Locate part (cve/locate-part)
-THe **locate-part** CVE is used to determine part location to determine X, Y, and A error offsets from a known 
+THe **locate-part** CVE is provides a part location used to determine X, Y, and A error offsets from a known 
 pickup tip image position.
 The CVE calculates the RotatedRect for the minimum area rectangle of the part shown in the current camera image.
 The part is detected by subtracting a previously saved background image.
