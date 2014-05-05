@@ -1,9 +1,12 @@
-### [FireREST](Home) Pick and Place Computer Vision Endpoints
-Each [[CVE]] used for pick-and-place operations is defined here.
-Given paths assume a path prefix that specifies a camera (e.g., `http://scn411/firerest/cv/1/`)
+### Pick and Place CVEs
+The following computer vision end points are
+useful in pick-and-place (PnP) applications.
+PnP applications pick up parts (e.g., computer chip) 
+and place them precisely
+on an assembly such as a printed circuit board.
 
-* [Calculate image offset](cve-calc-offset)
-* [Locate part](cve-locate-part)
+* [Calculate image offset](cve-calc-offset) for position calibration
+* [Locate part](cve-locate-part) for XYA error detection
 
 ### See Also
 * [[FireREST-CV]]
