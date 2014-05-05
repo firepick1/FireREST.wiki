@@ -2,7 +2,7 @@
 Each [[CVE]] used for pick-and-place operations is defined here.
 Given paths assume a path prefix that specifies a camera (e.g., `http://scn411/firerest/cv/1/`)
 
-### Calculate image offset
+### CVE: Calculate image offset (calc-offset)
 The **calc-offset** CVE is useful for calibration and positioning.
 The CVE calculates the offset between the current camera image and a saved image. 
 The processed computer vision data model is defined by 
@@ -10,7 +10,7 @@ The processed computer vision data model is defined by
 
 * _Example:_ http://scn411/firerest/cv/1/calc-offset/[[process.json]]
 
-### Locate part 
+### CVE: Locate part (locate-part)
 THe **locate-part** CVE is used to determine part location to determine X, Y, and A error offsets from a known 
 pickup tip image position.
 The CVE calculates the RotatedRect for the minimum area rectangle of the part shown in the current camera image.
@@ -19,3 +19,5 @@ Return JSON model containing [minAreaRect stage model](https://github.com/firepi
 
 * _Example:_ http://scn411/firerest/cv/1/locate-part/[[process.json]]
 
+### See Also
+* [[FireREST-CV]]
