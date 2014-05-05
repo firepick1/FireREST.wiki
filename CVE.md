@@ -5,3 +5,5 @@ A _Computer Vision Endpoint_ handles the vision processing for a specific use ca
 
 ### See Also
 * [[FireREST-CV]]
+* [[FireREST-CV-PnP]]
+

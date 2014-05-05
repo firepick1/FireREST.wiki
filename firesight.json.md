@@ -22,4 +22,7 @@ Return/update/delete FireSight JSON specification for vision recognition pipelin
 The JSON format for a pipeline is defined on the [FireSight wiki](https://github.com/firepick1/FireSight/wiki).
 See individual CVE definitions for restrictions that may apply. 
 
+### See Also
+* [[FireREST-CV]]
+* [[FireREST-CV-PnP]]
 

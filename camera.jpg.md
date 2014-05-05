@@ -8,3 +8,7 @@ Image is lossy and compressed for best bandwidth usage.
 * **MIME:** image/jpeg
 * **status 404:** Camera not available
 
+### See Also
+* [[FireREST-CV]]
+* [[FireREST-CV-PnP]]
+

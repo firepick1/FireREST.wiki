@@ -8,3 +8,7 @@ The saved image is lossless and is available to the CVE FireSight pipeline as "s
 * **output:** image/png
 * **status 404:** Unknown CVE; image never saved
 
+### See Also
+* [[FireREST-CV]]
+* [[FireREST-CV-PnP]]
+

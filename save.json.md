@@ -15,3 +15,7 @@ The returned JSON provides information about the saved camera image:
 
 * **time** timestamp provided for relative timing with resolution in seconds.
 
+### See Also
+* [[FireREST-CV]]
+* [[FireREST-CV-PnP]]
+
