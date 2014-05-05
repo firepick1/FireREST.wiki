@@ -8,7 +8,7 @@ The CVE calculates the offset between the current camera image and a saved image
 The processed computer vision data model is defined by 
 [calcOffset](https://github.com/firepick1/FireSight/wiki/op-calcOffset):
 
-* _Example:_ http://scn411/firerest/cv/1/calc-offset/[[process.json]]
+* _Example:_ http://scn411/firerest/cv/1/cve/calc-offset/[[process.json]]
 
 ### Locate part (cve/locate-part)
 THe **locate-part** CVE is used to determine part location to determine X, Y, and A error offsets from a known 
@@ -17,7 +17,7 @@ The CVE calculates the RotatedRect for the minimum area rectangle of the part sh
 The part is detected by subtracting a previously saved background image.
 Return JSON model containing [minAreaRect stage model](https://github.com/firepick1/FireSight/wiki/op-minAreaRect).
 
-* _Example:_ http://scn411/firerest/cv/1/locate-part/[[process.json]]
+* _Example:_ http://scn411/firerest/cv/1/cve/locate-part/[[process.json]]
 
 ### See Also
 * [[FireREST-CV]]
