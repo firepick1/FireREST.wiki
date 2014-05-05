@@ -2,7 +2,7 @@
 Process current camera image using CVE FireSight pipeline and return 
 resulting JSON computer vision data model.
 
-_Example:_ http://svn411/firerest/cv/1/cve/calc-offset/process.json
+* _Example:_ http://svn411/firerest/cv/1/cve/calc-offset/process.json
 
 #### HTTP GET
 * **output:** application/json

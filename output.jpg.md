@@ -6,12 +6,7 @@ This CVE Operation is available at multiple levels:
 * _Example:_ http://svn411/firerest/cv/1/cve/calc-offset/pipeline.jpg
 * _Example:_ http://svn411/firerest/cv/1/cve/pipeline.jpg
 
-#### HTTP 
-* **method:** GET
-* **input:** n/a
+#### HTTP GET
 * **output:** image/jpeg
-* **parameters:** n/a
 * **status: 404" Unknown CVE; pipeline never processed
-
-
 
