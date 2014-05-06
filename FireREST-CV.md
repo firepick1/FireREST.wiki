@@ -10,7 +10,7 @@ having REST commands for that use case.
 
 <img src="FireREST-CV.jpg">
 
-### REST Camera Selection and Operations
+### REST Camera Resources
 Although most SBC's will have one camera, some SBC's such as Raspberry Pi Compute Module support two cameras.
 The first segment of a _FireREST-CV_ URL specifies a camera by its index. In most cases, the camera index will be `1`: 
 
@@ -19,13 +19,14 @@ The first segment of a _FireREST-CV_ URL specifies a camera by its index. In mos
 Each camera has dedicated resources:
 <table> <tr><th>Resource</th><th>Camera Operation</th></tr>
 <tr><th>[[camera.jpg]]</th> <td>Return current camera image.</td></tr>
+<tr><th>[[monitor.jpg]]</th> <td>Return monitoring image for operator.</td></tr>
 </table>
 
 Although not required, cameras will normally have one or more computer vision endpoints.
 
-### REST Camera Computer Vision Endpoints
-Each CVE handles a particular computer vision use case. For example, to locate a part in the camera's field of view, we might 
-use:
+### REST CVE Resources
+Each computer vision endpoint is dedicated to a single computer vision use case. 
+For example, to locate a part in the camera's field of view, we might use the following CVE resource:
 
 * _Example:_ http://scn411/firerest/cv/1/cve/locate-part/process.json
 

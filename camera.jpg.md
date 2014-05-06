@@ -11,4 +11,7 @@ Image is lossy and compressed for best bandwidth usage.
 ### See Also
 * [[FireREST-CV]]
 * [[FireREST-CV-PnP]]
+* [[camera.jpg]]
+* [[output.jpg]]
+* [[monitor.jpg]]
 
