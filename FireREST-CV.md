@@ -25,7 +25,7 @@ Each camera has dedicated resources:
 Although not required, cameras will normally have one or more computer vision endpoints.
 
 ### REST CVE Resources
-Each computer vision endpoint is dedicated to a single computer vision use case. 
+Each computer vision endpoint handles a single use case. 
 For example, to locate a part in the camera's field of view, we might use the following CVE resource:
 
 * _Example:_ http://scn411/firerest/cv/1/cve/locate-part/process.json
