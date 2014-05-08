@@ -16,10 +16,19 @@ The first segment of a _FireREST-CV_ URL specifies a camera by its index. In mos
 
 * _Example:_ http://scn411/firerest/cv/1/...
 
-Each camera has dedicated resources:
+Following the camera index is the name of the camera profile. The _gray_ profile is standard. The _bgr_ profile 
+is available for color cameras. Other profiles may be added in the future. 
+
+* _Example:_ http://scn411/firerest/cv/1/gray/...
+
+Following the camera profile is the name of a camera resource.
+
+* _Example:_ http://scn411/firerest/cv/1/gray/camera.jpg
+
 <table> <tr><th>Resource</th><th>Camera Operation</th></tr>
 <tr><th>[[camera.jpg]]</th> <td>Return current camera image.</td></tr>
 <tr><th>[[monitor.jpg]]</th> <td>Return monitoring image for operator.</td></tr>
+<tr><th>[[cve]]</th> <td>computer vision endpoints.</td></tr>
 </table>
 
 Although not required, cameras will normally have one or more computer vision endpoints.
@@ -28,7 +37,7 @@ Although not required, cameras will normally have one or more computer vision en
 Each computer vision endpoint handles a single use case. 
 For example, to locate a part in the camera's field of view, we might use the following CVE resource:
 
-* _Example:_ http://scn411/firerest/cv/1/cve/locate-part/process.json
+* _Example:_ http://scn411/firerest/cv/1/gray/cve/locate-part/process.json
 
 The returned JSON object gives us the part's location and orientation:
 <pre>
