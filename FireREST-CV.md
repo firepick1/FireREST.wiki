@@ -17,7 +17,7 @@ The first segment of a _FireREST-CV_ URL specifies a camera by its index. In mos
 * _Example:_ http://scn411/firerest/cv/1/...
 
 Following the camera index is the name of the camera profile. The _gray_ profile is standard. The _bgr_ profile 
-is available for color cameras. Other profiles may be added in the future. 
+(i.e., Blue/Green/Red) is available for color cameras. Other profiles may be added in the future. 
 
 * _Example:_ http://scn411/firerest/cv/1/gray/...
 
