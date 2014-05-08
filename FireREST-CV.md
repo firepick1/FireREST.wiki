@@ -28,6 +28,7 @@ Following the camera profile is the name of a camera resource.
 <table> <tr><th>Resource</th><th>Camera Operation</th></tr>
 <tr><th>[[camera.jpg]]</th> <td>Return current camera image.</td></tr>
 <tr><th>[[monitor.jpg]]</th> <td>Return monitoring image for operator.</td></tr>
+<tr><th>[[output.jpg]]</th> <td> Return pipeline image from last pipeline invocationg triggered by [[save.json]].</td></tr>
 <tr><th>[[cve]]</th> <td>computer vision endpoints.</td></tr>
 </table>
 
@@ -70,7 +71,6 @@ Each CVE provides the following vision recognition resources:
   CVE's have individual image storage, which is useful for 
   FireSight pipelines that compare current and prior camera images.</td></tr>
 <tr><th>[[saved.png]]</th> <td> Return saved camera image.</td></tr>
-<tr><th>[[output.jpg]]</th> <td> Return pipeline image from last pipeline invocationg triggered by [[save.json]].</td></tr>
 </table>
 
 ### Implementation Strategy
