@@ -9,6 +9,7 @@ FireREST(TM) is an [open-source](https://github.com/firepick1/FireREST/blob/mast
 * [[FireREST-CV-PNP]] Pick and Place Vision
 
 ### REST API: CNC Model Synchronization
+* TBD
 
 ### Implementations
 * [[REF-Raspberry-Pi]]
