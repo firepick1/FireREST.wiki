@@ -1,0 +1,16 @@
+Follow these instructions to install FireREST on your Raspberry Pi and turn it into a smart camera node. 
+
+### Prerequisites
+1. Raspberry Pi
+1. Raspberry Pi Camera
+1. [Pre-configure your Raspberry Pi](https://github.com/firepick1/FirePick/wiki/EPIB)
+
+> **NOTE:** FireREST requires the camera. Both _raspistill_ and _raspivid_ will fail with ENOSPC error as long as FireFUSE is mounted. 
+
+#### Build FireREST
+If you want to tinker with FireREST software, you'll need to build it:
+
+1. `git clone git://github.com/firepick1/FireREST ~/FireREST; cd FireREST`
+1. `time sudo ./build` _build FireREST_
+1. `cat /dev/firefuse/status` _test it!_
+
