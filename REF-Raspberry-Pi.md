@@ -9,8 +9,8 @@ The following URLs are currently supported:
 
 * `/firerest/cv/1/camera.jpg` 0.17s
 * `/firerest/cv/1/output.jpg` 0.54s
-* **/firerest/cv/1/monitor.jpg** 0.15s
-* **/firerest/cv/1/gray/cve/calc-offset/save.json** 0.60s
-* **/firerest/cv/1/gray/cve/calc-offset/process.json** 0.68s
-* **/firerest/cv/1/bgr/cve/calc-offset/save.json** 0.10s
-* **/firerest/cv/1/bgr/cve/calc-offset/process.json** 1.12s
+* `/firerest/cv/1/monitor.jpg` 0.15s
+* `/firerest/cv/1/gray/cve/calc-offset/save.json` 0.60s
+* `/firerest/cv/1/gray/cve/calc-offset/process.json` 0.68s
+* `/firerest/cv/1/bgr/cve/calc-offset/save.json` 0.10s
+* `/firerest/cv/1/bgr/cve/calc-offset/process.json` 1.12s
