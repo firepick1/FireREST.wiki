@@ -62,15 +62,15 @@ The returned JSON object gives us the part's location and orientation:
 
 
 ### REST CVE Resources
-Each CVE provides one or more of the following vision recognition resources:
+Each CVE provides one or more of the following vision recognition resources. See [CVE documentation](CVE):
 <table> <tr><th>Resource</th><th>CVE Operation</th></tr>
 <tr><th>[[process.json]]</th> <td>Process the current camera image and return the resulting JSON data model. (Required)</td></tr>
-<tr><th>[[save.json]] (Normally provided)</th> 
+<tr><th>[[save.json]]</th> 
   <td>Save current camera image for later use only by the given CVE.  
   CVE's have individual image storage, which is useful for 
-  FireSight pipelines that compare current and prior camera images.</td></tr>
-<tr><th>[[firesight.json]]</th> <td>Return/update FireSight JSON pipeline that implements a vision recognition use case. (If supported)</td></tr>
-<tr><th>[[saved.png]]</th> <td> Return saved camera image. (If supported)</td></tr>
+  FireSight pipelines that compare current and prior camera images. (Required for some CVEs)</td></tr>
+<tr><th>[[firesight.json]]</th> <td>Return/update FireSight JSON pipeline that implements a vision recognition use case. (Optional)</td></tr>
+<tr><th>[[saved.png]]</th> <td> Return saved camera image. (Optional)</td></tr>
 </table>
 
 ### Implementation Strategy
