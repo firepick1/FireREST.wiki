@@ -12,5 +12,5 @@ FireREST(TM) is an [open-source](https://github.com/firepick1/FireREST/blob/mast
 * TBD
 
 ### Implementations
-* Raspberry Pi [installation](Install Raspberry Pi) and [benchmarks](REF Raspberry Pi)
+* Raspberry Pi [installation](Raspberry Pi Installation) and [benchmarks](Raspberry Pi Benchmarks)
 * [[Implement-FireREST]]
