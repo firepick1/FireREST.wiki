@@ -1,4 +1,9 @@
 ### Implementation Strategy
+The easiest way to implement a smart camera node that supports FireREST is to use Linux.
+Linux is available on most embedded systems. 
+FireREST requires the compute power of a [Raspberry Pi](REF Raspberry Pi) or better.
+Arduino's won't be able to handle the vision recognition.
+
 On Linux systems, [FUSE](http://fuse.sourceforge.net/) is a great way to implement FireREST. 
 With FUSE, you can implement a virtual file system with the FireREST resource hierarchy.
 Then use NodeJS to implement the FireREST protocol by mapping URLs to FUSE file paths.
