@@ -1,6 +1,6 @@
 ### Reference Implementation: Raspberry Pi
 In the following, the server part of the URL is omitted.
-Results shown are elapsed time divided by 100 trials as tested by _siege_:
+Results shown are elapsed time divided by 100 trials as tested by [siege](http://www.joedog.org/siege-home/):
 
 * _Example:_ siege -b - c 1 -r 100 http://firepick:8000/firerest/cv/1/camera.jpg
 
