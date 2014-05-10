@@ -7,7 +7,7 @@ Follow these instructions to install FireREST on your Raspberry Pi and turn it i
 
 > **NOTE:** FireREST requires the camera. Both _raspistill_ and _raspivid_ will fail with ENOSPC error as long as FireFUSE is mounted. 
 
-### OPTION 1. Build FireREST
+### OPTION 1. Build FireREST (<30m)
 If you want to tinker with FireREST software, you'll need to build it:
 
 1. `git clone git://github.com/firepick1/FireREST ~/FireREST; cd FireREST`
