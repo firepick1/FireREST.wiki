@@ -15,7 +15,7 @@ manufacturing network.
 
 ### REST API Reference
 <table>
-<tr><th>Computer Vision</th>
+<tr><th><a href="FireREST-CV.md">Computer Vision</a></th>
 <td>
 <ul>
 <li>[[FireREST-CV]] Overview
