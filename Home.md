@@ -13,9 +13,9 @@ manufacturing network.
 * Raspberry Pi [installation](Raspberry Pi Installation) and [benchmarks](Raspberry Pi Benchmarks)
 * [[Implement-FireREST]]
 
-### REST API Reference
+### Reference
 <table>
-<tr><th><a href="FireREST-CV.md">Computer Vision</a></th>
+<tr><th><a href="FireREST-CV">Computer Vision REST API</a></th>
 <td>
 <ul>
 <li>[[FireREST-CV]] Overview
