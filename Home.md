@@ -11,6 +11,7 @@ manufacturing network.
 ### Getting Started
 1. [See a simple example](FirePick Delta)
 1. [Install FireREST on a Raspberry Pi](Raspberry Pi Installation)
+1. [Check the peformance of your FireRest&trade; implementation](Performance)
 1. [Implement a FireREST node](Implement FireREST)
 
 ### Reference

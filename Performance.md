@@ -1,8 +1,12 @@
 There are many things you can do to improve/degrade the performance of a FireREST network.
 
-### Wi-Fi is slow
+### Load Tests
+FireREST provides a [load test for benchmarking](https://github.com/firepick1/FireREST/blob/master/test/load).
+Load test output is written to `target/load.log`, which can be compared with other logs in the _test_ folder.
+
+### Use Wired Networks
 Although we commonly focus on _bandwidth_ as a measure of network speed, a more important
-consideration is _response latency_. FireREST requests fall into two groups:
+consideration for manufacturing is _response latency_. FireREST requests fall into two groups:
 
 1. **Readily available large data chunks** such as JPG images.
 1. **small data chunks with processing delays** such as JSON responses from FireSight pipelines
@@ -10,7 +14,11 @@ consideration is _response latency_. FireREST requests fall into two groups:
 Network protocols are designed to work quickly with responsive nodes. The corollary is that
 slow nodes will exhibit latency. For example, a Raspberry Pi on a 
 [wired network](https://github.com/firepick1/FireREST/blob/master/test/sd30MB-wired.log) will typically 
-respond to a [[process.json]] request about 1.7 times faster than on a 
+respond to a [[process.json]] request about 1.5 times faster than on a 
 [wi-fi network](https://github.com/firepick1/FireREST/blob/master/test/sd30MB-edimax.log).
 
-
+### Use Fast SD Cards
+Single board computers on a manufacturing network often use SD cards for data storage.
+Use high-quality SD cards with data transfer speeds of 30MB/s or higher.
+Additionally, SD cards slow down (as much as 4x slower) after repeated writes.
+Replace or reformat SD cards after prolonged use.
