@@ -2,7 +2,7 @@
 
 Welcome to the FireREST&trade; wiki!
 
-FireREST&trade; is an [open-source](https://github.com/firepick1/FireREST/blob/master/LICENSE) REST protocol for computer aided manufacturing. With FireREST&trade;, you can connect 
+FireREST&trade; is an [open-source](https://github.com/firepick1/FireREST/blob/master/LICENSE) REST protocol for automated manufacturing. With FireREST&trade;, you can connect 
 smart camera nodes, CNC application nodes, CNC machines and browser GUIs in a flexible, extensible
 manufacturing network.
 
@@ -10,9 +10,9 @@ manufacturing network.
 
 ### Getting Started
 1. [See a simple example](FirePick Delta)
-1. [Install FireREST on a Raspberry Pi](Raspberry Pi Installation)
+1. [Install FireREST&trade; on a Raspberry Pi](Raspberry Pi Installation)
 1. [Check the peformance of your FireRest&trade; implementation](Performance)
-1. [Implement a FireREST node](Implement FireREST)
+1. [Implement a FireREST&trade; node](Implement FireREST)
 
 ### Reference
 <table>
