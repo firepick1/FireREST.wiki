@@ -2,14 +2,17 @@ There are many things you can do to improve/degrade the performance of a FireRES
 
 ### Load Tests
 FireREST provides a [load test for benchmarking](https://github.com/firepick1/FireREST/blob/master/test/load).
-Load test output is written to `target/load.log`, which can be compared with other logs in the _test_ folder.
+Load test output is written to `target/load.log`.
+Compare your `target/load.log` with other logs in the _test_ folder.
+* [Raspberry Pi: High overclock, 30MB/s SD, wired network](https://github.com/firepick1/FireREST/blob/master/test/sd30MB-wired.log)
+* [Raspberry Pi: High overclock, 30MB/s SD, wi-fi network](https://github.com/firepick1/FireREST/blob/master/test/sd30MB-edimax.log).
 
 ### Use Wired Networks
 Although we commonly focus on _bandwidth_ as a measure of network speed, a more important
 consideration for manufacturing is _response latency_. FireREST requests fall into two groups:
 
 1. **Readily available large data chunks** such as JPG images.
-1. **small data chunks with processing delays** such as JSON responses from FireSight pipelines
+1. **Small data chunks with processing delays** such as JSON responses from FireSight pipelines
 
 Network protocols are designed to work quickly with responsive nodes. The corollary is that
 slow nodes will exhibit latency. For example, a Raspberry Pi on a 
