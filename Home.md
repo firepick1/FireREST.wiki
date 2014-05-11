@@ -8,13 +8,15 @@ manufacturing network.
 
 <img src="wiki/FireREST-network.jpg">
 
-### REST API: Computer Vision 
+### Getting Started
+* [See a simple example](FirePick Delta)
+* Raspberry Pi [installation](Raspberry Pi Installation) and [benchmarks](Raspberry Pi Benchmarks)
+* [[Implement-FireREST]]
+
+### REST API Reference
+Computer Vision:
 * [[FireREST-CV]] Overview
 * [[FireREST-CV-PNP]] Pick and Place Vision
 
-### REST API: CNC Model Synchronization
+Application Model Synchronization:
 * TBD
-
-### Getting Started
-* Raspberry Pi [installation](Raspberry Pi Installation) and [benchmarks](Raspberry Pi Benchmarks)
-* [[Implement-FireREST]]
