@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/wiki/firepick1/FireREST/FireREST.png">
 
-Welcome to the FireREST&tm; wiki!
+Welcome to the FireREST&trade; wiki!
 
 FireREST(TM) is an [open-source](https://github.com/firepick1/FireREST/blob/master/LICENSE) REST protocol for computer aided manufacturing. With FireREST(TM), you can connect 
 smart camera nodes, CNC application nodes, CNC machines and browser GUIs in flexible, extensible
@@ -17,14 +17,12 @@ manufacturing network.
 <table>
 <tr><th>[[FireREST-CV]]</th>
 <td>
-Computer Vision REST APIs:
 <ul>
-<li>[[FireREST-CV-PNP]] Pick and Place Vision
+<li>[[FireREST-CV-PNP]] Pick and Place Computer Vision
 </ul>
 </td>
 </tr>
 <tr><th>[[FireREST-DOM]]</a></th>
-Application Domain Model Synchronization REST APIs:
 <td>
 <ul>
 <li>[[FireREST-DOM-PnP]] Pick and Place Applications
