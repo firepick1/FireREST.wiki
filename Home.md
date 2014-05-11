@@ -11,6 +11,6 @@ FireREST(TM) is an [open-source](https://github.com/firepick1/FireREST/blob/mast
 ### REST API: CNC Model Synchronization
 * TBD
 
-### Implementations
+### Install FireREST
 * Raspberry Pi [installation](Raspberry Pi Installation) and [benchmarks](Raspberry Pi Benchmarks)
 * [[Implement-FireREST]]
