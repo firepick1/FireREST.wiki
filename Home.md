@@ -6,6 +6,8 @@ FireREST(TM) is an [open-source](https://github.com/firepick1/FireREST/blob/mast
 smart camera nodes, CNC application nodes, CNC machines and browser GUIs in flexible, extensible
 manufacturing network.
 
+<img src="FireREST-network.jpg">
+
 ### REST API: Computer Vision 
 * [[FireREST-CV]] Overview
 * [[FireREST-CV-PNP]] Pick and Place Vision
