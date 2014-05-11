@@ -23,7 +23,7 @@ manufacturing network.
 </ul>
 </td>
 </tr>
-<tr><th>Application Synchronization</th>
+<tr><th><a href="FireREST-DOM">Application Synchronization REST API</a></th>
 <td>
 <ul>
 <li>TBD
