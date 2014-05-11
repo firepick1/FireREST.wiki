@@ -14,9 +14,16 @@ manufacturing network.
 * [[Implement-FireREST]]
 
 ### REST API Reference
-Computer Vision:
+<table>
+<tr><th>Computer Vision</th>
+<td>
 * [[FireREST-CV]] Overview
 * [[FireREST-CV-PNP]] Pick and Place Vision
-
-Application Model Synchronization:
+</td>
+</tr>
+<tr><th>Application Synchronization</th>
+<td>
 * TBD
+</td>
+</tr>
+</table>
