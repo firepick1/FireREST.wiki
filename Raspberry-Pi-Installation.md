@@ -14,3 +14,6 @@ If you want to tinker with FireREST software, you'll need to build it:
 1. `time sudo PATH=$PATH ./build` _build FireREST_
 1. `cat /dev/firefuse/status` _test it!_
 
+
+### See Also
+* [[Raspberry Pi Benchmarks]]
