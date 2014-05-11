@@ -17,13 +17,17 @@ manufacturing network.
 <table>
 <tr><th>Computer Vision</th>
 <td>
-* [[FireREST-CV]] Overview
-* [[FireREST-CV-PNP]] Pick and Place Vision
+<ul>
+<li>[[FireREST-CV]] Overview
+<li>[[FireREST-CV-PNP]] Pick and Place Vision
+</ul>
 </td>
 </tr>
 <tr><th>Application Synchronization</th>
 <td>
-* TBD
+<ul>
+<li>TBD
+</ul>
 </td>
 </tr>
 </table>
