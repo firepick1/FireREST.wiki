@@ -15,14 +15,14 @@ manufacturing network.
 
 ### Reference
 <table>
-<tr><th><a href="FireREST-CV">Computer Vision REST API</a></th>
+<tr><th>[Computer Vision REST API](FireREST-CV)</a></th>
 <td>
 <ul>
 <li>[[FireREST-CV-PNP]] Pick and Place Vision
 </ul>
 </td>
 </tr>
-<tr><th><a href="FireREST-DOM">Application REST API</a></th>
+<tr><th>[Application REST API](FireREST-APP)</a></th>
 <td>
 <ul>
 <li>[[FireREST-DOM-PnP]] Pick and Place Applications
