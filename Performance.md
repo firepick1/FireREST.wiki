@@ -1,4 +1,4 @@
-There are many things you can do to improve/degrade the performance of a FireREST network.
+There are many things you can do to improve/degrade the performance of a FireREST&trade; network.
 
 ### Load Tests
 FireREST provides a [load test for benchmarking](https://github.com/firepick1/FireREST/blob/master/test/load).
@@ -9,7 +9,7 @@ Compare your `target/load.log` with other logs in the _test_ folder.
 
 ### Use Wired Networks
 Although we commonly focus on _bandwidth_ as a measure of network speed, a more important
-consideration for manufacturing is _response latency_. FireREST requests fall into two groups:
+consideration for manufacturing is _response latency_. FireREST&trade; requests fall into two groups:
 
 1. **Readily available large data chunks** such as JPG images.
 1. **Small data chunks with processing delays** such as JSON responses from FireSight pipelines
