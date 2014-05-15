@@ -5,7 +5,7 @@ Follow these instructions to install FireREST on your Raspberry Pi and turn it i
 1. Raspberry Pi Camera
 1. [Pre-configure your Raspberry Pi](https://github.com/firepick1/FirePick/wiki/EPIB)
 
-### Build FireREST on your Raspberry Pi:
+### Build FireREST (<45m)
 
 1. `ssh pi@firepick`
 1. `cd FireREST`
