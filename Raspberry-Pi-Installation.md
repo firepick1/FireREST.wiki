@@ -13,12 +13,18 @@ If you want to tinker with FireREST software, you'll need to build it:
 1. `git clone git://github.com/firepick1/FireREST ~/FireREST; cd FireREST`
 1. `sudo ./build`
 
-To test it FireREST:
+To test FireREST on a Raspberry Pi with FireFUSE:
+
+1. SSH to your Raspberry Pi
+1. `cd FireREST`
 1. `node server/firerest.js`
-1. http://firepick:8001/
+1. Open a browser to view http://firepick:8001/
 
+To test FireREST on any Linux computer:
 
-
+1. `cd FireREST`
+1. `node server/firerest.js`
+1. Open a browser to view http://localhost:8001/
 
 ### See Also
 * [[Raspberry Pi Benchmarks]]
