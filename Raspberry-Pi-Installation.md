@@ -3,6 +3,7 @@ Follow these instructions to install FireREST on your Raspberry Pi and turn it i
 ### Prerequisites
 1. Raspberry Pi
 1. Raspberry Pi Camera
+1. An 80MB/s SD card (for best performance)
 1. [Pre-configure your Raspberry Pi](https://github.com/firepick1/FirePick/wiki/EPIB)
 
 ### Build FireREST (<45m)
