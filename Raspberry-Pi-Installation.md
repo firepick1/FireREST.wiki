@@ -11,8 +11,13 @@ Follow these instructions to install FireREST on your Raspberry Pi and turn it i
 If you want to tinker with FireREST software, you'll need to build it:
 
 1. `git clone git://github.com/firepick1/FireREST ~/FireREST; cd FireREST`
-1. `time sudo PATH=$PATH ./build` _build FireREST_
-1. `cat /dev/firefuse/status` _test it!_
+1. `sudo ./build`
+
+To test it FireREST:
+1. `node server/firerest.js`
+1. http://firepick:8001/
+
+
 
 
 ### See Also
