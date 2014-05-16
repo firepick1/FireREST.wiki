@@ -1,12 +1,12 @@
 ### Reference Implementation: Raspberry Pi
 In the following, the server part of the URL is omitted.
-[Load test results](https://github.com/firepick1/FireFuse/blob/master/test/sd30MB-dd-wired.log)
+[Load test results](https://github.com/firepick1/FireREST/blob/master/test/sd30MB-dd-wired.log)
 were obtained using the following hardware:
 
 * Raspberry Pi Model B 512MB
 * Wired Ethernet
 * Raspberry Pi camera
-* 16GB 30MB/s SD card freshly built according to [FireREST instructions](https://github.com/firepick1/FireREST/wiki/Raspberry%20Pi%20Installation)
+* 16GB 30MB/s SD card, heavily used, but freshly built according to [FireREST instructions](https://github.com/firepick1/FireREST/wiki/Raspberry%20Pi%20Installation)
 
 Response times shown were reported by [siege](http://www.joedog.org/siege-home/):
 
