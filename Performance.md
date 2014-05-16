@@ -4,8 +4,9 @@ There are many things you can do to improve/degrade the performance of a FireRES
 FireREST provides a [load test for benchmarking](https://github.com/firepick1/FireREST/blob/master/test/load).
 Load test output is written to `target/load.log`.
 Compare your `target/load.log` with other logs in the _test_ folder.
-* [Raspberry Pi: High overclock, 30MB/s SD, wired network](https://github.com/firepick1/FireREST/blob/master/test/sd30MB-wired.log)
-* [Raspberry Pi: High overclock, 30MB/s SD, wi-fi network](https://github.com/firepick1/FireREST/blob/master/test/sd30MB-edimax.log).
+* [Raspberry Pi: High overclock, 30MB/s SD heavily used, wired network](https://github.com/firepick1/FireREST/blob/master/test/sd30MB-wired.log)
+* [Raspberry Pi: High overclock, 30MB/s SD heavily used, but re-imaged, wired network](https://github.com/firepick1/FireREST/blob/master/test/sd30MB-dd-wired.log)
+* [Raspberry Pi: High overclock, 30MB/s SD heavily used, wi-fi network](https://github.com/firepick1/FireREST/blob/master/test/sd30MB-edimax.log).
 
 ### Use Wired Networks
 Although we commonly focus on _bandwidth_ as a measure of network speed, a more important
