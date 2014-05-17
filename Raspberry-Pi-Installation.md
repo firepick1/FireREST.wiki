@@ -17,11 +17,16 @@ For a quick installation:
 
 1. Unzip and install the prebuilt
 [FireREST Raspberry Pi image](https://drive.google.com/file/d/0Bxwx5FQhk4CvYXFMUG84WXN3dGM/edit?usp=sharing)
-1. `ssh pi@firepick`
+1. `ssh pi@raspberrypi`
 1. `sudo raspi-config`
 1. **Expand Filesystem** `Yes`
 1. **Change User Password** change your password or allow the world to hack your home!
+1. **Advanced Options|Hostname** `firepick`
 1. **Would you like to reboot now?** `Yes`
+
+Now launch the FireREST web service and test it:
+
+1. `ssh pi@firepick`
 1. `cd FireREST; node server/firerest.js`
 1. Open a browser to view [http://firepick:8001](http://firepick:8001)
 
