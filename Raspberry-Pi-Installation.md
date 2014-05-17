@@ -46,7 +46,16 @@ From your main computer:
 1. `node server/firerest.js`
 1. Open a browser to view [http://firepick:8001](http://firepick:8001)
 
-> **NOTE:** FireREST requires the camera, which cannot be shared. Both _raspistill_ and _raspivid_ will fail with ENOSPC error as long as FireFUSE is mounted. 
+For best performance, be sure to defragment the Linux partition after you customize your FireREST installation.
+This will squeeze all the unchanging files together for efficient SD access.
+For example, you can use [gparted](http://gparted.org/) to shrink the Linux partition to its minimum size. 
+After you minimize the partition, go ahead and Expand the Filesystem (see above) to use the entire SD card for
+normal write operations. Defragmenting your SD card can increase FireREST performance by 3x or more.
+
+### Read Me
+Your FireREST installation behaves differently than a standard Raspberry Pi:
+
+* FireREST requires the camera, which cannot be shared. Both _raspistill_ and _raspivid_ will fail with ENOSPC error as long as FireFUSE is mounted. 
 
 ### See Also
 * [[Raspberry Pi Benchmarks]]
