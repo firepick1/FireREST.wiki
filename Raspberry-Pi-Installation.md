@@ -2,6 +2,7 @@ Follow these instructions to install FireREST on your Raspberry Pi and turn it i
 
 ### Prerequisites
 We recommend that you use two SD cards, one for a standard Raspberry Pi image, and one for FireREST. This will help you diagnose any hardware problems you may have. It will also give you experience installing a Raspberry Pi image:
+
 1. Raspberry Pi
 1. Raspberry Pi Camera
 1. Two SD cards (30MB/s or faster for best performance)
@@ -11,6 +12,7 @@ We recommend that you use two SD cards, one for a standard Raspberry Pi image, a
 
 ### OPTION 1. FireREST Quick Installation (~15m)
 For a quick installation:
+
 1. Install the prebuilt
 [FireREST Raspberry Pi image](https://drive.google.com/file/d/0Bxwx5FQhk4CvYXFMUG84WXN3dGM/edit?usp=sharing)
 in place of the [standard Raspberry Pi image](http://elinux.org/RPi_Easy_SD_Card_Setup).
