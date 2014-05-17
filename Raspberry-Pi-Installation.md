@@ -8,7 +8,9 @@ We recommend that you use two SD cards, one for a standard Raspberry Pi image, a
 1. Two SD cards (30MB/s or faster for best performance)
 1. On the first SD card, install the [standard Raspberry Pi image](http://elinux.org/RPi_Easy_SD_Card_Setup).
 1. [Test the camera](http://www.raspberrypi.org/wp-content/uploads/2013/07/RaspiCam-Documentation.pdf)
-1. Install FireREST on the second SD card, choosing one of the options below.
+
+At this point, you have working hardware and are ready to install 
+FireREST on the second SD card, choosing one of the options below.
 
 ### OPTION 1. FireREST Quick Installation (~15m)
 For a quick installation:
