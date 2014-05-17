@@ -1,13 +1,34 @@
 Follow these instructions to install FireREST on your Raspberry Pi and turn it into a smart camera node. For best results, start with a blank SD card and dedicate that card to FireREST only. FireREST installation on an existing Raspberry Pi SD card with other software is not supported.
 
 ### Prerequisites
+We recommend that you use two SD cards, one for a standard Raspberry Pi image, and one for FireREST. This will help you diagnose any hardware problems you may have. It will also give you experience installing a Raspberry Pi image:
 1. Raspberry Pi
 1. Raspberry Pi Camera
-1. An 80MB/s SD card (for best performance)
+1. Two SD cards (30MB/s or faster for best performance)
+1. On the first SD card, install the [standard Raspberry Pi image](http://elinux.org/RPi_Easy_SD_Card_Setup).
+1. [Test the camera](http://www.raspberrypi.org/wp-content/uploads/2013/07/RaspiCam-Documentation.pdf)
+1. Install FireREST on the second SD card, choosing one of the options below.
+
+### OPTION 1. FireREST Quick Installation (~15m)
+For a quick installation:
+1. Install the prebuilt
+[FireREST Raspberry Pi image](https://drive.google.com/file/d/0Bxwx5FQhk4CvYXFMUG84WXN3dGM/edit?usp=sharing)
+in place of the [standard Raspberry Pi image](http://elinux.org/RPi_Easy_SD_Card_Setup).
+1. `ssh pi@firepick`
+1. `sudo raspi-config`
+1. **Expand Filesystem** `Yes`
+1. **Change User Password** change your password or allow the world to hack your home!
+1. **Would you like to reboot now?** `Yes`
+1. `cd FireREST; node server/firerest.js`
+1. Open a browser to view [http://firepick:8001](http://firepick:8001)
+
+### OPTION 2. FireREST Custom Installation (~60m)
+For a custom installation, start with a standard Raspberry Pi:
+
 1. [Pre-configure your Raspberry Pi](https://github.com/firepick1/FirePick/wiki/EPIB)
 
-### Build FireREST (<45m)
-FireREST has many components (e.g., OpenCV, FireSight, FireFUSE, FirePiCam, etc.) which will be installed and even built on your Raspberry Pi. This process will take some time. In the future, we will provide SD card images to expedite installation.
+Now install and build FireREST components (e.g., OpenCV, FireSight, FireFUSE, FirePiCam, jannson, etc.).
+This process will take some time, but gives you more control over how things fit together.
 
 From your main computer:
 
