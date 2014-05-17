@@ -15,7 +15,6 @@ For a quick installation:
 
 1. Install the prebuilt
 [FireREST Raspberry Pi image](https://drive.google.com/file/d/0Bxwx5FQhk4CvYXFMUG84WXN3dGM/edit?usp=sharing)
-in place of the [standard Raspberry Pi image](http://elinux.org/RPi_Easy_SD_Card_Setup).
 1. `ssh pi@firepick`
 1. `sudo raspi-config`
 1. **Expand Filesystem** `Yes`
