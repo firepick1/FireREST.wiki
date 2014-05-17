@@ -13,7 +13,7 @@ We recommend that you use two SD cards, one for a standard Raspberry Pi image, a
 ### OPTION 1. FireREST Quick Installation (~15m)
 For a quick installation:
 
-1. Install the prebuilt
+1. Unzip and install the prebuilt
 [FireREST Raspberry Pi image](https://drive.google.com/file/d/0Bxwx5FQhk4CvYXFMUG84WXN3dGM/edit?usp=sharing)
 1. `ssh pi@firepick`
 1. `sudo raspi-config`
