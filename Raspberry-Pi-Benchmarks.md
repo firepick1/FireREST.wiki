@@ -20,8 +20,18 @@ Response times shown were reported by [siege](http://www.joedog.org/siege-home/)
 
 ### CVE Benchmarks
 The [calc-offset](https://github.com/firepick1/FireFuse/blob/master/cv/1/gray/cve/calc-offset/firesight.json)
-computer vision endpoint shows the performance tradeoffs between the _bgr_ and _gray_ camera profiles:
+computer vision endpoint shows the performance tradeoffs between the _bgr_ and _gray_ camera profiles.
+
+save.json:
+
 * `/firerest/cv/1/gray/cve/calc-offset/save.json` 0.13s
-* `/firerest/cv/1/gray/cve/calc-offset/process.json` 0.12s
 * `/firerest/cv/1/bgr/cve/calc-offset/save.json` 0.17s
+
+process.json:
+
+* `/firerest/cv/1/gray/cve/calc-offset/process.json` 0.12s
 * `/firerest/cv/1/bgr/cve/calc-offset/process.json` 0.19s
+
+### See Also
+
+* [[Performance]]

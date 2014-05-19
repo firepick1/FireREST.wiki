@@ -21,8 +21,17 @@ slow nodes will exhibit latency. For example, a Raspberry Pi on a
 respond to a [[process.json]] request about 1.5 times faster than on a 
 [wi-fi network](https://github.com/firepick1/FireREST/blob/master/test/sd30MB-edimax.log).
 
-### Use Fast SD Cards
-Single board computers on a manufacturing network often use SD cards for data storage.
+### Use Fast and Fresh SD Cards
+Single board computers often use SD cards for data storage.
 Use high-quality SD cards with data transfer speeds of 30MB/s or higher.
 Additionally, SD cards slow down (as much as 4x slower) after repeated writes.
-Replace or reformat SD cards after prolonged use.
+Replace or reformat SD cards after prolonged use. [GParted](http://gparted.org/) or other similar
+software will freshen up your SD card by minimizing the SD card partition. Expand the partition
+after minimizing and you'll get your speed boost.
+
+Transfer speeds do make some difference. Benchmarks suggest as much as 1.2x speed boost can be
+had with a card that's twice as fast. However :
+
+* [SD card 45MB/s](https://github.com/firepick1/FireREST/blob/master/test/sd45MB-wired.log) will typically 
+* [SD card 80MB/s](https://github.com/firepick1/FireREST/blob/master/test/sd80MB-wired.log) will typically 
+
