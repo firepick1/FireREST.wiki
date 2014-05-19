@@ -30,8 +30,11 @@ software will freshen up your SD card by minimizing the SD card partition. Expan
 after minimizing and you'll get your speed boost.
 
 Transfer speeds do make some difference. Benchmarks suggest as much as 1.2x speed boost can be
-had with a card that's twice as fast. However :
+had with a card that's twice as fast. However, it may not be worth the cost:
 
-* [SD card 45MB/s](https://github.com/firepick1/FireREST/blob/master/test/sd45MB-wired.log) will typically 
-* [SD card 80MB/s](https://github.com/firepick1/FireREST/blob/master/test/sd80MB-wired.log) will typically 
+* [SD card 45MB/s](https://github.com/firepick1/FireREST/blob/master/test/sd45MB-wired.log) 
+* [SD card 80MB/s](https://github.com/firepick1/FireREST/blob/master/test/sd80MB-wired.log)
+
+### See Also
+* [[Raspberry-Pi-Benchmarks]]
 
