@@ -35,6 +35,11 @@ had with a card that's twice as fast. However, it may not be worth the cost:
 * [SD card 45MB/s](https://github.com/firepick1/FireREST/blob/master/test/sd45MB-wired.log) 
 * [SD card 80MB/s](https://github.com/firepick1/FireREST/blob/master/test/sd80MB-wired.log)
 
+### Use Grayscale
+Color is prettier, but if you can use grayscale, your FireREST/CV CVEs will only have to deal with 1/3 the information
+and will run faster. For example, CVE _locate-part_ will typically run about 1.6x faster in the _gray_ profile instead
+of the _bgr_ profile.
+
 ### See Also
 * [[Raspberry-Pi-Benchmarks]]
 
