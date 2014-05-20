@@ -44,7 +44,7 @@ The _config.json_ document is a JSON object with the following attributes:
 * **FireREST** FireREST global configuration (see below)
 * **cv** if present, this attribute declares the [FireREST/CV computer vision configuration](config.cv)
 
-#### config.json: FireREST
+#### `config.FireREST` General Configuration
 The **FireREST** attribute of the _config.json_ object defines _FireREST&trade; metadata.
 <pre>"FireREST":{"title":"Raspberry Pi FireFUSE","provider":"FireFUSE"}</pre>
 
