@@ -42,7 +42,7 @@ From your main computer:
 
 1. `ssh pi@firepick`
 1. `git clone git://github.com/firepick1/FireREST; cd FireREST`
-1. `sudo ./build`
+1. `time sudo ./build`
 1. `node server/firerest.js`
 1. Open a browser to view [http://firepick:8001](http://firepick:8001)
 
