@@ -1,6 +1,8 @@
-_FireREST&trade;_ configuration file.
+### FireREST Configuration
+This document is the reference document for _FireREST&trade;_ configuration,
+which is specified by _config.json_. The _config.json_ document enumerates and defines supported _FireREST&trade;_ services and protocols for client as well as server discovery. 
 
-### Example:
+### Example _config.json_
 <pre>
 { "FireREST":{"title":"Raspberry Pi FireFUSE","provider":"FireFUSE"},
   "cv":{
@@ -34,3 +36,19 @@ _FireREST&trade;_ configuration file.
   }
 }
 </pre>
+
+### Reference
+The _config.json_ document is a JSON object with the following attributes:
+
+* **FireREST** FireREST global configuration (see below)
+* **cv** [[config.json (CV)]] FireREST/CV computer vision configuration
+
+##### FireREST config.json
+The **FireREST** attribute of the _config.json_ object defines _FireREST&trade; metadata.
+<pre>"FireREST":{"title":"Raspberry Pi FireFUSE","provider":"FireFUSE"}</pre>
+
+* **title** descriptive text for humans
+* **provider** specifies the service provider implementation. This can be: 
+`Demo` for static content,
+`FireFUSE` for FireFUSE implementations (e.g., Raspberry Pi)
+
