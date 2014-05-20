@@ -38,11 +38,11 @@ Here is an example of _config.json_:
 }
 </pre>
 
-#### config.json: Root Object
+#### `config` Root Object
 The _config.json_ document is a JSON object with the following attributes:
 
 * **FireREST** FireREST global configuration (see below)
-* **cv** [[config.json: cv]] FireREST/CV computer vision configuration
+* **cv** if present, this attribute declares the [FireREST/CV computer vision configuration](config.cv)
 
 #### config.json: FireREST
 The **FireREST** attribute of the _config.json_ object defines _FireREST&trade; metadata.
