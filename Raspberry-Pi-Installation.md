@@ -13,22 +13,29 @@ At this point, you have working hardware and are ready to install
 FireREST on the second SD card, choosing one of the options below.
 
 ### OPTION 1. FireREST Quick Installation (~15m)
-For a quick installation:
+For a quick installation, download, unzip and install an existing FireREST Raspberry Pi image:
 
-1. Unzip and install the prebuilt
-[FireREST Raspberry Pi image](https://drive.google.com/file/d/0Bxwx5FQhk4CvYXFMUG84WXN3dGM/edit?usp=sharing)
+* [FireREST sd-image-190514.gz](https://drive.google.com/file/d/0Bxwx5FQhk4CvVTVsOUJObjdQYnM/edit?usp=sharing)
+* [FireREST sd-image-160514.gz](https://drive.google.com/file/d/0Bxwx5FQhk4CvYXFMUG84WXN3dGM/edit?usp=sharing)
+
+Login and complete your Raspberry Pi installation:
+
 1. `ssh pi@raspberrypi`
-1. `sudo raspi-config`
-1. **Expand Filesystem** `Yes`
-1. **Change User Password** change your password or allow the world to hack your home!
-1. **Advanced Options|Hostname** `firepick`
-1. **Would you like to reboot now?** `Yes`
-
-Now launch the FireREST web service and test it:
-
-1. `ssh pi@firepick`
 1. `cd FireREST; node server/firerest.js`
 1. Open a browser to view [http://firepick:8001](http://firepick:8001)
+
+Once you've verified that FireREST works, go ahead and customize your Raspberry Pi:
+
+1. `sudo raspi-config`
+1. **Expand Filesystem** `Yes`
+1. **Change User Password** _change your password or allow the world to hack your home!_
+1. **Advanced Options|Hostname** `firepick`
+1. **Internationalisation Options | Change Locale** _choose a UTF-8 locale such as en_US.UTF-8_
+1. **Internationalisation Options | Change Timezone** _where you live_
+1. **Enable Camera** `Yes`
+1. **Overclock** `High` _usually works. If your RPi freeze intermittently, choose a lower speed._
+1. **Advanced Options|Memory Split** `16` _Provide more RAM for compiler, etc._
+1. **Would you like to reboot now?** `Yes`
 
 ### OPTION 2. FireREST Custom Installation (~60m)
 For a custom installation, start with a standard Raspberry Pi:
