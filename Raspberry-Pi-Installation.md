@@ -12,7 +12,7 @@ We recommend that you use two SD cards, one for a standard Raspberry Pi image, a
 At this point, you have working hardware and are ready to install 
 FireREST on the second SD card, choosing one of the options below.
 
-### OPTION 1. FireREST Quick Installation (~15m)
+### OPTION 1. FireREST Quick Installation (~10m)
 For a quick installation, download, unzip and install an existing FireREST Raspberry Pi image:
 
 * [FireREST sd-image-190514.gz](https://drive.google.com/file/d/0Bxwx5FQhk4CvVTVsOUJObjdQYnM/edit?usp=sharing)
