@@ -4,7 +4,7 @@ If present, the `config.cv` JSON object indicates that the _FireREST&trade;_ ser
 * **cve_map** names and defines [Computer Vision Endpoints](CVE) referenced elsewhere in the configuration object
 * **camera_map** names and defines the cameras and vision recognition profiles
 
-### `config.cv.cve_map`
+#### `config.cv.cve_map`
 A JSON object whose attributes name and define the CVEs provided by the vision recognition service. Example:
 <pre>
 "calc-offset":{
@@ -15,6 +15,24 @@ A JSON object whose attributes name and define the CVEs provided by the vision r
   ]
 }
 </pre>
+The CVE configuration has the following attributes:
 
-### `config.cv.camera_map`
+* `firesight` is a [FireSight](https://github.com/firepick1/FireSight) pipeline definition
+
+#### `config.cv.camera_map`
+A JSON object whose attributes name and define the camera(s) provided by the vision recognition service. Example:
+<pre>
+"1":{
+  "profile_map":{
+    "gray":{ "cve_names":[ "calc-offset", "locate-part" ] },
+    "bgr":{ "cve_names":[ "calc-offset", "locate-part" ] }
+  }
+}
+</pre>
+The camera configuration has the following attributes:
+
+* `profile_map` is a JSON object whose attributes name and define the camera profiles
+
+#### `config.cv.camera_map[` _camera_name_ `].profile_map[` _profile_name_ `].cve_names`
+A JSON array of the names of the CVEs used in the camera profile.
 
