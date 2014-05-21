@@ -4,7 +4,7 @@ If present, the `config.cv` JSON object indicates that the _FireREST&trade;_ ser
 * **cve_map** names and defines [Computer Vision Endpoints](CVE) referenced elsewhere in the configuration object
 * **camera_map** names and defines the cameras and vision recognition profiles
 
-#### `config.cv.cve_map`
+#### config.cv.`cve_map`
 A JSON object whose attributes name and define the CVEs provided by the vision recognition service. Example:
 <pre>
 "calc-offset":{
