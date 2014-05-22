@@ -1,5 +1,6 @@
 ### Computer Vision Configuration
-_FireREST&trade; CV_ computer vision configuration is provided by the `cv` JSON object.
+Smart camera nodes declare and define a _FireREST&trade; CV_ computer vision service 
+via the `cv` JSON object.
 
 ### Example
 <pre>
@@ -39,8 +40,7 @@ _FireREST&trade; CV_ computer vision configuration is provided by the `cv` JSON 
 ### Reference
 
 #### <img height=16px src=wrench.png> `cv`
-If present, the `cv` JSON object indicates that the _FireREST&trade;_ server 
-provides a [FireREST/CV](FireREST CV) camera and computer vision service.  Example:
+Maps to the definition of a computer vision service. Example:
 <pre>
 "cv":{
   "cve_map":{ ... },
@@ -49,8 +49,9 @@ provides a [FireREST/CV](FireREST CV) camera and computer vision service.  Examp
 </pre>
 
 #### <img height=16px src=wrench.png> `cve_map`
-A JSON object whose attributes name and define the [CVEs] provided by the vision recognition service. 
-CVE names should be URL friendly. Example:
+Maps to a JSON object whose attributes name and define the [CVEs] provided by the vision recognition service. 
+Since CVEs can be shared amongst camera profiles, they are all declared in one place. Individual profiles
+bind to CVEs by their name. CVE names should be URL friendly. Example:
 <pre>
 "cve_map": {
   "calc-offset":{ ... },
@@ -60,7 +61,7 @@ CVE names should be URL friendly. Example:
 </pre>
 
 #### <img height=16px src=wrench.png> _cve_name_ 
-A JSON object that defines the CVE. Example:
+Maps to a JSON object that defines the CVE. Example:
 <pre>
 "calc-offset":{
   "firesight": [ ... ]
@@ -68,7 +69,7 @@ A JSON object that defines the CVE. Example:
 </pre>
 
 #### <img height=16px src=wrench.png> `firesight`
-A JSON array that defines the [FireSight pipeline](https://github.com/firepick1/FireSight). Example:
+Maps to a JSON array that defines the [FireSight pipeline](https://github.com/firepick1/FireSight). Example:
 <pre>
 "firesight": [
   {"op":"calcOffset", "name":"model", "minval":0.7, "roi":[350,50,100,100],
@@ -78,7 +79,7 @@ A JSON array that defines the [FireSight pipeline](https://github.com/firepick1/
 </pre>
 
 #### <img height=16px src=wrench.png> `camera_map`
-A JSON object whose attributes name and define the camera(s) provided by the vision recognition service. 
+Maps to a JSON object whose attributes name and define the camera(s) provided by the vision recognition service. 
 Camera names should be URL friendly. Example:
 <pre>
 "camera_map":{
@@ -87,7 +88,7 @@ Camera names should be URL friendly. Example:
 </pre>
 
 #### <img height=16px src=wrench.png> _camera_name_
-A JSON object that defines a camera and its profiles. Example:
+Maps to a JSON object that defines a camera and its profiles. Example:
 <pre>
 "1":{
   "profile_map":{ ... }
@@ -95,7 +96,7 @@ A JSON object that defines a camera and its profiles. Example:
 </pre>
 
 #### <img height=16px src=wrench.png> `profile_map`
-A JSON object whose attributes name and define the profile(s) provided by the camera. Example:
+Maps to a JSON object whose attributes name and define the profile(s) provided by the camera. Example:
 <pre>
 "profile_map":{
   "gray":{ "cve_names":[ "calc-offset", "locate-part" ] },
@@ -104,13 +105,13 @@ A JSON object whose attributes name and define the profile(s) provided by the ca
 </pre>
 
 #### <img height=16px src=wrench.png> _profile_name_
-A JSON object that defines the profile. Example:
+Maps to a JSON object that defines the profile. Example:
 <pre>
 "gray":{ "cve_names":[ "calc-offset", "locate-part" ] }
 </pre>
 
 #### <img height=16px src=wrench.png> `cve_names`
-A JSON array that names the CVEs used in the profile. Example:
+Maps to a JSON array that names the CVEs used in the profile. Example:
 <pre>
 "cve_names":[ "calc-offset", "locate-part" ] 
 </pre>
