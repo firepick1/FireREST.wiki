@@ -3,7 +3,7 @@
 ### Reference
 
 #### <img height=16px src=wrench.png> `FireREST`
-Maps to general servvice configuration.
+Maps to JSON object that defines general service configuration.
 Example: <pre>"FireREST":{"title":"Raspberry Pi FireFUSE","provider":"FireFUSE"}</pre>
 
 #### <img height=16px src=wrench.png> `title`
@@ -11,7 +11,7 @@ Maps to JSON string with a descriptive title for the _FireREST&trade;_ service.
 Example: <pre>"title":"Raspberry Pi FireFUSE"</pre>
 
 #### <img height=16px src=wrench.png> `provider`
-Maps to JSON string that determines the content source for the service:
+Maps to JSON string that identifies the content source for the service. Supported values are:
 
 * `Demo` static demonstration content
 * `FireFUSE` live camera content provided by FireFUSE.
@@ -20,4 +20,5 @@ Example: <pre>"title":"Raspberry Pi FireFUSE"</pre>
 
 ### See Also
 * [[config.json]]
+* [[config.cv]]
 
