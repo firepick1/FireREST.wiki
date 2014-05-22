@@ -4,24 +4,27 @@ If present, the `config.cv` JSON object indicates that the _FireREST&trade;_ ser
 * **cve_map** names and defines [Computer Vision Endpoints](CVE) referenced elsewhere in the configuration object
 * **camera_map** names and defines the cameras and vision recognition profiles
 
-#### <img height=16px src=wrench.png> `cve_map`
+##### <img height=16px src=wrench.png> `cve_map`
 A JSON object whose attributes name and define the CVEs provided by the vision recognition service. Example:
 <pre>
 "cve_map": {
-  "calc-offset":{
-    "firesight": [
-      {"op":"calcOffset", "name":"model", "minval":0.7, "roi":[350,50,100,100],
-	"xtol":32, "ytol":32, "channels":[], "template":"{{saved}}" },
-      {"op":"drawRects", "model":"model", "color":[32,255,32]}
-    ]
+  "calc-offset":{ ... },
+  "locate-part":{ ... }
   }
 }
 </pre>
 
-#### <img height=16px src=wrench.png> `cve_map.` _cve_name_ `.firesight`
-[FireSight](https://github.com/firepick1/FireSight) pipeline definition
+##### <img height=16px src=wrench.png> `cve_map.` _cve_name_ `.firesight`
+[FireSight](https://github.com/firepick1/FireSight) pipeline definition. Example:
+<pre>
+"firesight": [
+  {"op":"calcOffset", "name":"model", "minval":0.7, "roi":[350,50,100,100],
+    "xtol":32, "ytol":32, "channels":[], "template":"{{saved}}" },
+  {"op":"drawRects", "model":"model", "color":[32,255,32]}
+]
+</pre>
 
-#### <img height=16px src=wrench.png> `camera_map`
+##### <img height=16px src=wrench.png> `camera_map`
 A JSON object whose attributes name and define the camera(s) provided by the vision recognition service. Example:
 <pre>
 "camera_map":{
