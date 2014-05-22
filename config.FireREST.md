@@ -16,7 +16,7 @@ Maps to JSON string that identifies the content source for the service. Supporte
 * `Demo` static demonstration content
 * `FireFUSE` live camera content provided by FireFUSE.
 
-Example: <pre>"title":"Raspberry Pi FireFUSE"</pre>
+Example: <pre>"provider":"Demo"</pre>
 
 ### See Also
 * [[config.json]]
