@@ -107,7 +107,7 @@ Maps to a JSON object whose attributes name and define the profile(s) provided b
 </pre>
 
 #### <img height=16px src=wrench.png> _profile_name_
-Maps to a JSON object that defines the profile. Example:
+Maps to a JSON object that defines the profile. Profile names should be URL friendly. Example:
 <pre>
 "gray":{ "cve_names":[ "calc-offset", "locate-part" ] }
 </pre>
