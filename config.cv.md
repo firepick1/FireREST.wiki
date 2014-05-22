@@ -51,8 +51,9 @@ Maps to the definition of a computer vision service. Example:
 #### <img height=16px src=wrench.png> `cve_map`
 Maps to a JSON object whose attributes name and define the [CVEs] provided by the vision recognition service. 
 Since CVEs can be shared amongst camera profiles, they are all declared in one place. Individual profiles
-bind to CVEs by their name. CVE names should be URL friendly. Example:
-<pre>
+bind to CVEs by their name. Since there is no limit to the number of CVEs you can define. In fact, it is
+best practice to define a CVE for each particular use case (e.g., "calc-offset-feeder-1-tape-1").
+Example: <pre>
 "cve_map": {
   "calc-offset":{ ... },
   "locate-part":{ ... }
@@ -61,7 +62,8 @@ bind to CVEs by their name. CVE names should be URL friendly. Example:
 </pre>
 
 #### <img height=16px src=wrench.png> _cve_name_ 
-Maps to a JSON object that defines the CVE. Example:
+Maps to a JSON object that defines the CVE. 
+CVE names should be URL friendly. Example:
 <pre>
 "calc-offset":{
   "firesight": [ ... ]
