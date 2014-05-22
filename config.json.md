@@ -1,6 +1,8 @@
 ### FireREST Configuration
 This document is the reference document for _FireREST&trade;_ configuration,
-which is specified by _config.json_. The _config.json_ document enumerates and defines supported _FireREST&trade;_ services and protocols for client as well as server discovery. 
+which is specified by _config.json_. 
+The _config.json_ document enumerates and defines supported _FireREST&trade;_ 
+services and protocols for client as well as server discovery. 
 
 ### Example
 Here is an example of _config.json_:
@@ -39,8 +41,8 @@ Here is an example of _config.json_:
 </pre>
 
 ### Reference
-The `config.json` JSON object has the following attributes:
+The `config.json` JSON object defines the following configuration JSON objects:
 
-* [`FireREST` configuration](config.FireREST)
-* [`cv` computer vision configuration](config.cv)
+* [[config.FireREST]]
+* [[config.cv]]
 
