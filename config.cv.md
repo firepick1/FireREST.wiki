@@ -7,25 +7,29 @@ If present, the `config.cv` JSON object indicates that the _FireREST&trade;_ ser
 #### <img height=16px src=wrench.png> `cve_map`
 A JSON object whose attributes name and define the CVEs provided by the vision recognition service. Example:
 <pre>
-"calc-offset":{
-  "firesight": [
-    {"op":"calcOffset", "name":"model", "minval":0.7, "roi":[350,50,100,100],
-      "xtol":32, "ytol":32, "channels":[], "template":"{{saved}}" },
-    {"op":"drawRects", "model":"model", "color":[32,255,32]}
-  ]
+"cve_map": {
+  "calc-offset":{
+    "firesight": [
+      {"op":"calcOffset", "name":"model", "minval":0.7, "roi":[350,50,100,100],
+	"xtol":32, "ytol":32, "channels":[], "template":"{{saved}}" },
+      {"op":"drawRects", "model":"model", "color":[32,255,32]}
+    ]
+  }
 }
 </pre>
-The CVE configuration has the following attributes:
 
-* `firesight` is a [FireSight](https://github.com/firepick1/FireSight) pipeline definition
+#### <img height=16px src=wrench.png> `cve_map.` _cve_name_ `.firesight`
+[FireSight](https://github.com/firepick1/FireSight) pipeline definition
 
-#### `config.cv.camera_map`
+#### <img height=16px src=wrench.png> `camera_map`
 A JSON object whose attributes name and define the camera(s) provided by the vision recognition service. Example:
 <pre>
-"1":{
-  "profile_map":{
-    "gray":{ "cve_names":[ "calc-offset", "locate-part" ] },
-    "bgr":{ "cve_names":[ "calc-offset", "locate-part" ] }
+"camera_map":{
+  "1":{
+    "profile_map":{
+      "gray":{ "cve_names":[ "calc-offset", "locate-part" ] },
+      "bgr":{ "cve_names":[ "calc-offset", "locate-part" ] }
+    }
   }
 }
 </pre>
