@@ -38,18 +38,9 @@ Here is an example of _config.json_:
 }
 </pre>
 
-#### `config` Root Object
-The _config.json_ document is a JSON object with the following attributes:
+### Reference
+The `config.json` JSON object has the following attributes:
 
-* **FireREST** FireREST global configuration (see below)
-* **cv** if present, this attribute declares the [FireREST/CV computer vision configuration](config.cv)
-
-#### `config.FireREST` General Configuration
-The **FireREST** attribute of the _config.json_ object defines _FireREST&trade; metadata.
-<pre>"FireREST":{"title":"Raspberry Pi FireFUSE","provider":"FireFUSE"}</pre>
-
-* **title** descriptive text for humans
-* **provider** specifies the service provider implementation. This can be: 
-`Demo` for static content,
-`FireFUSE` for FireFUSE implementations (e.g., Raspberry Pi)
+* [`FireREST` configuration](config.FireREST)
+* [`cv` computer vision configuration](config.cv)
 
