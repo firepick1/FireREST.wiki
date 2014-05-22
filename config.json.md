@@ -1,4 +1,3 @@
-### FireREST Configuration
 This document is the reference document for _FireREST&trade;_ configuration,
 which is specified by _config.json_. 
 The _config.json_ document enumerates and defines supported _FireREST&trade;_ 
