@@ -1,8 +1,11 @@
 ### _FireREST&trade;/CV_ Computer Vision Configuration
-If present, the `config.cv` JSON object indicates that the _FireREST&trade;_ server provides a [FireREST/CV](FireREST CV) camera and computer vision service. The `cv` JSON object has these attributes:
-
-* **cve_map** names and defines [Computer Vision Endpoints](CVE) referenced elsewhere in the configuration object
-* **camera_map** names and defines the cameras and vision recognition profiles
+If present, the `config.cv` JSON object indicates that the _FireREST&trade;_ server provides a [FireREST/CV](FireREST CV) camera and computer vision service. Example:
+<pre>
+"cv":{
+  "cve_map":{ ... },
+  "camera_map":{ ... }
+}
+</pre>
 
 ##### <img height=16px src=wrench.png> `cve_map`
 A JSON object whose attributes name and define the CVEs provided by the vision recognition service. Example:
@@ -14,7 +17,15 @@ A JSON object whose attributes name and define the CVEs provided by the vision r
 }
 </pre>
 
-##### <img height=16px src=wrench.png> `cve_map.` _cve_name_ `.firesight`
+##### <img height=16px src=wrench.png> _cve_name_ 
+A JSON object that defines the [[CVE]]. Example:
+<pre>
+"calc-offset":{
+  "firesight": [ ... ]
+}
+</pre>
+
+##### <img height=16px src=wrench.png> `.firesight`
 [FireSight](https://github.com/firepick1/FireSight) pipeline definition. Example:
 <pre>
 "firesight": [
