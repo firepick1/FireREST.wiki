@@ -1,4 +1,5 @@
-### _FireREST&trade;-CV_ Computer Vision Configuration
+### Computer Vision Configuration
+_FireREST&trade; CV_ computer vision configuration is provided by the `cv` JSON object.
 
 ### Example
 <pre>
