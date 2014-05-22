@@ -1,4 +1,41 @@
-### _FireREST&trade;/CV_ Computer Vision Configuration
+### _FireREST&trade;-CV_ Computer Vision Configuration
+
+### Example
+<pre>
+{ "FireREST":{"title":"Raspberry Pi FireFUSE","provider":"FireFUSE"},
+  "cv":{
+    "cve_map":{
+      "calc-offset":{
+	"firesight": [
+	  {"op":"calcOffset", "name":"model", "minval":0.7, "roi":[350,50,100,100],
+	    "xtol":32, "ytol":32, "channels":[], "template":"{{saved}}" },
+	  {"op":"drawRects", "model":"model", "color":[32,255,32]}
+	]
+      },
+      "locate-part":{
+	"firesight": [
+	  {"op":"absdiff", "path":"{{saved}}"},
+	  {"op":"threshold", "type":"{{type}}", "thresh":"{{thresh}}", "maxval":"{{maxval}}"},
+	  {"op":"morph", "ksize":"{{ksize}}", "mop":"{{mop}}", "iterations":"{{iterations}}", "shape":"{{shape}}"},
+	  {"op":"minAreaRect", "name":"singleBlob", "min":"{{min}}", "max":"{{max}}", "channel":"{{channel}}"},
+	  {"op":"stageImage", "stage":"input"},
+	  {"op":"drawRects", "model":"singleBlob", "thickness":"{{thickness}}", "color":"{{color||[255,0,255]}}"}
+	]
+      }
+    },
+    "camera_map":{
+      "1":{
+	"profile_map":{
+	  "gray":{ "cve_names":[ "calc-offset", "locate-part" ] },
+	  "bgr":{ "cve_names":[ "calc-offset", "locate-part" ] }
+	}
+      }
+    }
+  }
+}
+</pre>
+
+### Reference
 
 #### <img height=16px src=wrench.png> `cv`
 If present, the `cv` JSON object indicates that the _FireREST&trade;_ server 
@@ -11,7 +48,7 @@ provides a [FireREST/CV](FireREST CV) camera and computer vision service.  Examp
 </pre>
 
 #### <img height=16px src=wrench.png> `cve_map`
-A JSON object whose attributes name and define the CVEs provided by the vision recognition service. 
+A JSON object whose attributes name and define the [CVEs] provided by the vision recognition service. 
 CVE names should be URL friendly. Example:
 <pre>
 "cve_map": {
@@ -22,7 +59,7 @@ CVE names should be URL friendly. Example:
 </pre>
 
 #### <img height=16px src=wrench.png> _cve_name_ 
-A JSON object that defines the [[CVE]]. Example:
+A JSON object that defines the CVE. Example:
 <pre>
 "calc-offset":{
   "firesight": [ ... ]
