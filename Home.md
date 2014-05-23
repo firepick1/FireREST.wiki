@@ -6,7 +6,7 @@ FireREST&trade; is an [open-source](https://github.com/firepick1/FireREST/blob/m
 smart camera nodes, CNC application nodes, CNC machines and browser GUIs in a flexible, extensible
 manufacturing network.
 
-<img src="wiki/FireREST-network.jpg">
+<img src="wiki/FireREST-network.jpg" width=80%>
 
 ### Getting Started
 1. [See a simple example](FirePick Delta)
