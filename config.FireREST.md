@@ -18,6 +18,12 @@ Maps to JSON string that identifies the content source for the service. Supporte
 
 Example: <pre>"provider":"Demo"</pre>
 
+#### <img height=16px src=wrench.png> `version`
+Maps to JSON object that identifies the version of the service. 
+
+Example: <pre>"version":{"major":1,"minor":2,"patch":3}</pre>
+
+
 ### See Also
 * [[config.json]]
 * [[config.cv]]

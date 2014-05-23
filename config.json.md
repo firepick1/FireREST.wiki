@@ -45,3 +45,4 @@ The `config.json` JSON object defines the following configuration JSON objects:
 * [[config.FireREST]]
 * [[config.cv]]
 
+### Predefined configurations
