@@ -18,6 +18,7 @@ also serve as a reference implementation of the HTTP GET portion of the protocol
 
 ### Dive in and get started
 Use a pre-existing implementation or roll your own:
+
 1. [Install FireREST&trade; on a Raspberry Pi](Raspberry Pi Installation)
 1. [Check the peformance of your FireRest&trade; implementation](Performance)
 1. [Implement a FireREST&trade; node](Implement FireREST)
