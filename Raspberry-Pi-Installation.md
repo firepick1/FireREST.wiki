@@ -22,7 +22,7 @@ Login and complete your Raspberry Pi installation:
 
 1. `ssh pi@raspberrypi`
 1. `cd FireREST; node server/firerest.js`
-1. Open a browser to view [http://firepick:8001](http://firepick:8001)
+1. Open a browser to view [http://raspberrypi](http://raspberrypi)
 
 Once you've verified that FireREST works, go ahead and customize your Raspberry Pi:
 
@@ -51,7 +51,7 @@ From your main computer:
 1. `git clone git://github.com/firepick1/FireREST; cd FireREST`
 1. `time sudo ./build`
 1. `node server/firerest.js`
-1. Open a browser to view [http://firepick:8001](http://firepick:8001)
+1. Open a browser to view [http://firepick](http://firepick)
 
 For best performance, be sure to defragment the Linux partition after you customize your FireREST installation.
 This will squeeze all the unchanging files together for efficient SD access.

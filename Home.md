@@ -8,8 +8,15 @@ manufacturing network.
 
 <img src="wiki/FireREST-network.jpg" width=80%>
 
+### Explore the FireREST protocols 
+Following are test pages that exercise and demonstrate the _FireREST&trade;_ protocols
+using static content. Although these pages are for demonstration, they
+also serve as a reference implementation of the HTTP GET portion of the protocols:
+
+* [FireREST/CV computer vision](http://firepick1.github.io/firerest/cvtest.html)
+* TBD
+
 ### Getting Started
-1. [See a simple example](FirePick Delta)
 1. [Install FireREST&trade; on a Raspberry Pi](Raspberry Pi Installation)
 1. [Check the peformance of your FireRest&trade; implementation](Performance)
 1. [Implement a FireREST&trade; node](Implement FireREST)
