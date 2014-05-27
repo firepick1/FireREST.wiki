@@ -10,7 +10,7 @@ were obtained using the following hardware:
 
 Response times shown were reported by [siege](http://www.joedog.org/siege-home/):
 
-* _Example:_ siege -b - c 1 -r 100 http://firepick:8000/firerest/cv/1/camera.jpg
+* _Example:_ siege -b - c 1 -r 100 http://firepick:8080/firerest/cv/1/camera.jpg
 
 ### Camera Benchmarks
 
