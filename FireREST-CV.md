@@ -70,6 +70,7 @@ Resource availability depends on CVE design and implementation.
   CVE's have individual image storage, which is useful for 
   FireSight pipelines that compare current and prior camera images. (Required for some CVEs)</td></tr>
 <tr><th>[[firesight.json]]</th> <td>Return/update FireSight JSON pipeline that implements a vision recognition use case. (If supported)</td></tr>
+<tr><th>[[properties.json]]</th> <td>Return/update JSON CVE properties for FireSight pipeline. (If supported)</td></tr>
 <tr><th>[[saved.png]]</th> <td> Return saved camera image. (If supported)</td></tr>
 </table>
 
