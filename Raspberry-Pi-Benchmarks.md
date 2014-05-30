@@ -22,15 +22,15 @@ Response times shown were reported by [siege](http://www.joedog.org/siege-home/)
 The [calc-offset](https://github.com/firepick1/FireFuse/blob/master/cv/1/gray/cve/calc-offset/firesight.json)
 computer vision endpoint shows the performance tradeoffs between the _bgr_ and _gray_ camera profiles.
 
-save.json:
+save.cmd:
 
-* `/firerest/cv/1/gray/cve/calc-offset/save.json` 0.13s
-* `/firerest/cv/1/bgr/cve/calc-offset/save.json` 0.17s
+* `/firerest/cv/1/gray/cve/calc-offset/save.cmd` 0.13s
+* `/firerest/cv/1/bgr/cve/calc-offset/save.cmd` 0.17s
 
-process.json:
+process.cmd:
 
-* `/firerest/cv/1/gray/cve/calc-offset/process.json` 0.12s
-* `/firerest/cv/1/bgr/cve/calc-offset/process.json` 0.19s
+* `/firerest/cv/1/gray/cve/calc-offset/process.cmd` 0.12s
+* `/firerest/cv/1/bgr/cve/calc-offset/process.cmd` 0.19s
 
 ### See Also
 

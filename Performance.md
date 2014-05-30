@@ -18,7 +18,7 @@ consideration for manufacturing is _response latency_. FireREST&trade; requests 
 Network protocols are designed to work quickly with responsive nodes. The corollary is that
 slow nodes will exhibit latency. For example, a Raspberry Pi on a 
 [wired network](https://github.com/firepick1/FireREST/blob/master/test/sd30MB-wired.log) will typically 
-respond to a [[process.json]] request about 1.5 times faster than on a 
+respond to a [[process.cmd]] request about 1.5 times faster than on a 
 [wi-fi network](https://github.com/firepick1/FireREST/blob/master/test/sd30MB-edimax.log).
 
 ### Use Fast and Fresh SD Cards
