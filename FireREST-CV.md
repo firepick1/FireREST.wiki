@@ -28,7 +28,7 @@ Following the camera profile is the name of a camera resource.
 <table> <tr><th>Resource</th><th>Camera Operation</th></tr>
 <tr><th>[[camera.jpg]]</th> <td>Return current camera image.</td></tr>
 <tr><th>[[monitor.jpg]]</th> <td>Return monitoring image for operator.</td></tr>
-<tr><th>[[output.jpg]]</th> <td> Return pipeline image from last pipeline invocationg triggered by [[save.cmd]].</td></tr>
+<tr><th>[[output.jpg]]</th> <td> Return pipeline image from last pipeline invocationg triggered by [[save.fire]].</td></tr>
 <tr><th>[[cve]]</th> <td>computer vision endpoints.</td></tr>
 </table>
 
@@ -38,7 +38,7 @@ Although not required, cameras will normally have one or more computer vision en
 Each [[CVE]] handles a single use case. 
 For example, to locate a part in the camera's field of view, we might use the following CVE resource:
 
-* _Example:_ http://scn411/firerest/cv/1/gray/cve/locate-part/process.cmd
+* _Example:_ http://scn411/firerest/cv/1/gray/cve/locate-part/process.fire
 
 The returned JSON object gives us the part's location and orientation:
 <pre>
@@ -64,8 +64,8 @@ The returned JSON object gives us the part's location and orientation:
 Each CVE provides one or more of the resources. 
 Resource availability depends on CVE design and implementation.
 <table> <tr><th>Resource</th><th>CVE Operation</th></tr>
-<tr><th>[[process.cmd]]</th> <td>Process the current camera image and return the resulting JSON data model. (Required)</td></tr>
-<tr><th>[[save.cmd]]</th> 
+<tr><th>[[process.fire]]</th> <td>Process the current camera image and return the resulting JSON data model. (Required)</td></tr>
+<tr><th>[[save.fire]]</th> 
   <td>Save current camera image for later use only by the given CVE.  
   CVE's have individual image storage, which is useful for 
   FireSight pipelines that compare current and prior camera images. (Required for some CVEs)</td></tr>
