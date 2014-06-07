@@ -49,7 +49,7 @@ From your main computer:
 
 1. `ssh pi@firepick`
 1. `git clone git://github.com/firepick1/FireREST; cd FireREST`
-1. `sudo ./tinypi`
+1. `./tinypi`
 1. `time sudo ./build`
 1. `node server/firerest.js`
 1. Open a browser to view [http://firepick:8080](http://firepick:8080)
