@@ -21,7 +21,7 @@ place of the standard Raspberry Pi image:
 Your newly installed SD image is named `firepick` instead of `raspberrypi`.
 Login and complete your Raspberry Pi installation:
 
-1. `ssh pi@firepick` _password is `raspberry` but you should change it_
+1. `ssh pi@firepick` password is _raspberry_ but you should change it
 1. `cd FireREST; node server/firerest.js`
 1. Open a browser to view [http://firepick:8080](http://firepick:8080). 
 
