@@ -13,16 +13,17 @@ At this point, you have working hardware and are ready to install
 FireREST on the second SD card, choosing one of the options below.
 
 ### OPTION 1. FireREST Quick Installation (~10m)
-For a quick installation, download, unzip and install an existing FireREST Raspberry Pi image:
+For a quick installation, download, unzip and install a pre-built FireREST Raspberry Pi image on an SD card in 
+place of the standard Raspberry Pi image: 
 
-* [FireREST sd-image-190514.gz](https://drive.google.com/file/d/0Bxwx5FQhk4CvMmZUOXV6aEZvcGs/edit?usp=sharing)
-* [FireREST sd-image-160514.gz](https://drive.google.com/file/d/0Bxwx5FQhk4CvYXFMUG84WXN3dGM/edit?usp=sharing)
+* [FireREST sd-image-070614.gz](https://drive.google.com/file/d/0Bxwx5FQhk4CvWGk5QzJ2QVZQbUE/edit?usp=sharing)
 
+Your newly installed SD image is named `firepick` instead of `raspberrypi`.
 Login and complete your Raspberry Pi installation:
 
-1. `ssh pi@raspberrypi`
+1. `ssh pi@firepick` _password is `raspberry` but you should change it_
 1. `cd FireREST; node server/firerest.js`
-1. Open a browser to view [http://raspberrypi:8080](http://raspberrypi:8080)
+1. Open a browser to view [http://firepick:8080](http://firepick:8080). 
 
 Once you've verified that FireREST works, go ahead and customize your Raspberry Pi:
 
@@ -37,8 +38,16 @@ Once you've verified that FireREST works, go ahead and customize your Raspberry 
 1. **Advanced Options|Memory Split** `16` _Provide more RAM for compiler, etc._
 1. **Would you like to reboot now?** `Yes`
 
+Once you have installed a FireREST image, you can update it periodically:
+
+1. `ssh pi@firepick`
+1. `cd FireREST`
+1. `git pull`
+1. `sudo ./build`
+1. `node server/firerest.js`
+
 ### OPTION 2. FireREST Custom Installation (~60m)
-For a custom installation, start with a standard Raspberry Pi:
+For a custom installation equivalent to OPTION 1, start with a standard Raspberry Pi:
 
 1. [Pre-configure your Raspberry Pi](https://github.com/firepick1/FirePick/wiki/EPIB)
 
@@ -64,6 +73,15 @@ normal write operations. Defragmenting your SD card can increase FireREST perfor
 Your FireREST installation behaves differently than a standard Raspberry Pi:
 
 * FireREST requires the camera, which cannot be shared. Both _raspistill_ and _raspivid_ will fail with ENOSPC error as long as FireFUSE is mounted. 
+### Troubleshooting
 
+###### I can't ssh to firepick
+Your local network should detect your Raspberry Pi as `firepick` when it boots up. Things to try:
+
+1. Verify that SD card is fully inserted 
+1. Attach monitor and keyboard to your Raspberry Pi and use
+[ifconfig](http://en.wikipedia.org/wiki/Ifconfig) to determine the IP address of your Raspberry Pi, 
+1. Reboot your router and it may wake up and see your Raspberry Pi
+ 
 ### See Also
 * [[Raspberry Pi Benchmarks]]
