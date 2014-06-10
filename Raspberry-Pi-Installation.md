@@ -75,13 +75,27 @@ Your FireREST installation behaves differently than a standard Raspberry Pi:
 * FireREST requires the camera, which cannot be shared. Both _raspistill_ and _raspivid_ will fail with ENOSPC error as long as FireFUSE is mounted. 
 ### Troubleshooting
 
-###### I can't ssh to firepick
+#### I can't ssh to firepick
 Your local network should detect your Raspberry Pi as `firepick` when it boots up. Things to try:
 
 1. Verify that SD card is fully inserted 
 1. Attach monitor and keyboard to your Raspberry Pi and use
 [ifconfig](http://en.wikipedia.org/wiki/Ifconfig) to determine the IP address of your Raspberry Pi, 
 1. Reboot your router and it may wake up and see your Raspberry Pi
- 
+
+#### How do I turn off firerest web server?
+When you type `node server/firerest.js`, you launch the FireREST web server and you command prompt 
+is no longer available as long as the web server is running. 
+If you want to kill the web server:
+
+* `CTRL-C`
+
+If you want to interrupt the web server temporarily:
+
+* `CTRL-Z` to pause the web server and see the command prompt
+* `fg` to resume the web server or 
+* `kill %1` to kill the paused web server or
+* `bg` to resume the web server in the background
+
 ### See Also
 * [[Raspberry Pi Benchmarks]]
