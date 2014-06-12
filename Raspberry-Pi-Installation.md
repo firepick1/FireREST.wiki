@@ -73,7 +73,8 @@ normal write operations. Defragmenting your SD card can increase FireREST perfor
 Your FireREST installation behaves differently than a standard Raspberry Pi:
 
 * FireREST requires the camera, which cannot be shared. Both _raspistill_ and _raspivid_ will fail with ENOSPC error as long as FireFUSE is mounted. 
-### Troubleshooting
+
+#### Troubleshooting
 
 #### I can't ssh to firepick
 Your local network should detect your Raspberry Pi as `firepick` when it boots up. Things to try:
