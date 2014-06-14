@@ -2,7 +2,7 @@
 Return current raw camera image.
 The returned image is lossy and compressed for best bandwidth usage.
 
-* _Example:_ http://svn411/firerest/cv/1/gray/camera.jpg
+* _Example:_ http://firepick/firerest/cv/1/gray/camera.jpg
 
 ### HTTP GET
 * **MIME:** image/jpeg

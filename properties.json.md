@@ -2,7 +2,7 @@
 Return/update JSON CVE mutable properties. 
 Properties are added to the CVE FireSight pipeline as parameters available to all stages.
 
-* _Example:_ http://svn411/firerest/cv/1/gray/cve/calc-offset/properties.json
+* _Example:_ http://firepick/firerest/cv/1/gray/cve/calc-offset/properties.json
 
 ### HTTP GET
 * **MIME:** application/json
