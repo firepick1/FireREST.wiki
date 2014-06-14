@@ -1,5 +1,4 @@
-### Update Instructions  (~30m)
-Update your FireREST to the [latest version](http://firepick1.github.io/firerest/cvtest.html):
+### Update to [latest version](http://firepick1.github.io/firerest/cvtest.html) (~30m)
 
 ##### Raspberry Pi (FireREST FireFUSE content)
 1. `ssh pi@firepick`
