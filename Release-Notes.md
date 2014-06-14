@@ -1,16 +1,11 @@
-### Update Instructions 
-##### Raspberry Pi 
-SSH to your FirePick Raspberry Pi, get the latest and build.
+### Update Instructions  (~30m)
+Update your FireREST to the [latest version](http://firepick1.github.io/firerest/cvtest.html):
 
+##### Raspberry Pi (FireREST FireFUSE content)
 1. `ssh pi@firepick`
 1. `cd FireREST; git pull; sudo ./build`
 
-On a minor version change (e.g., 0.6 -> 0.7), this will take about 30m,
-since dependent FireSight and FireFUSE modules will be rebuilt as well.
-
-##### Unix
-On Unix you can also launch and test a static FireREST service:
-
+##### Unix (FireREST static content)
 1. `cd FireREST; git pull; sudo ./build`
 
 ### Release Notes
@@ -19,8 +14,6 @@ On Unix you can also launch and test a static FireREST service:
 You can now get and post properties.json for each CVE.
 CVE properties provide dynamic reconfiguration of CVE parameters,
 and you can now change reticle color, ROI, etc. on the fly.
-
-http://firepick1.github.io/firerest/cvtest.html
 
 To change the properties for a CVE:
 
