@@ -1,20 +1,19 @@
-### Update Instructions (Raspberry Pi) 
+### Update Instructions 
+##### Raspberry Pi 
 SSH to your FirePick Raspberry Pi, get the latest and build.
 
 1. `ssh pi@firepick`
-1. `cd FireREST`
-1. `git pull`
-1. `sudo ./build`
+1. `cd FireREST; git pull; sudo ./build`
 
 On a minor version change (e.g., 0.6 -> 0.7), this will take about 30m,
 since dependent FireSight and FireFUSE modules will be rebuilt as well.
 
-### Update Instructions (Unix)
+##### Unix
 On Unix you can also launch and test a static FireREST service:
 
-1. `cd FireREST`
-1. `git pull`
-1. `sudo ./build`
+1. `cd FireREST; git pull; sudo ./build`
+
+### Release Notes
 
 ##### FireREST 0.7.3
 You can now get and post properties.json for each CVE.
