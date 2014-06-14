@@ -1,10 +1,7 @@
-### Update to [latest version](http://firepick1.github.io/firerest/cvtest.html) (~30m)
+### Update Instructions (~30m)
+Update your FireREST to the [latest version](http://firepick1.github.io/firerest/cvtest.html).
+Static content builds are fast. FireFUSE builds will take longer.
 
-##### Raspberry Pi (FireREST FireFUSE content)
-1. `ssh pi@firepick`
-1. `cd FireREST; git pull; sudo ./build`
-
-##### Unix (FireREST static content)
 1. `cd FireREST; git pull; sudo ./build`
 
 ### Release Notes
