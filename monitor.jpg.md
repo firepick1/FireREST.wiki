@@ -3,7 +3,7 @@ Return image for operator monitoring. This will either be the current camera ima
 the latest FireSight pipeline output image for the camera.
 The returned image is lossy and compressed for best bandwidth usage.
 
-* _Example:_ http://firepick/firerest/cv/1/gray/monitor.jpg
+* _Example:_ http://firepick:8080/firerest/cv/1/gray/monitor.jpg
 
 ### HTTP GET
 * **output:** image/jpeg

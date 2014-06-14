@@ -2,7 +2,7 @@
 Saves current camera image as [[saved.png]] for later use by the CVE.
 Returns JSON model with information about the saved image.
 
-* _Example:_ http://firepick/firerest/cv/1/gray/cve/calc-offset/save.fire
+* _Example:_ http://firepick:8080/firerest/cv/1/gray/cve/calc-offset/save.fire
 
 ### HTTP GET
 * **output:** application/json

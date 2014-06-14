@@ -14,16 +14,16 @@ having REST commands for that use case.
 Although most SBC's will have one camera, some SBC's such as Raspberry Pi Compute Module support two cameras.
 The first segment of a _FireREST-CV_ URL specifies a camera by its index. In most cases, the camera index will be `1`: 
 
-* _Example:_ http://firepick/firerest/cv/1/...
+* _Example:_ http://firepick:8080/firerest/cv/1/...
 
 Following the camera index is the name of the camera profile. The _gray_ profile is standard. The _bgr_ profile 
 (i.e., Blue/Green/Red) is available for color cameras. Other profiles may be added in the future. 
 
-* _Example:_ http://firepick/firerest/cv/1/gray/...
+* _Example:_ http://firepick:8080/firerest/cv/1/gray/...
 
 Following the camera profile is the name of a camera resource.
 
-* _Example:_ http://firepick/firerest/cv/1/gray/camera.jpg
+* _Example:_ http://firepick:8080/firerest/cv/1/gray/camera.jpg
 
 <table> <tr><th>Resource</th><th>Camera Operation</th></tr>
 <tr><th>[[camera.jpg]]</th> <td>Return current camera image.</td></tr>
@@ -38,7 +38,7 @@ Although not required, cameras will normally have one or more computer vision en
 Each [[CVE]] handles a single use case. 
 For example, to locate a part in the camera's field of view, we might use the following CVE resource:
 
-* _Example:_ http://firepick/firerest/cv/1/gray/cve/locate-part/process.fire
+* _Example:_ http://firepick:8080/firerest/cv/1/gray/cve/locate-part/process.fire
 
 The returned JSON object gives us the part's location and orientation:
 <pre>

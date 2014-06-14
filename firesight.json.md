@@ -1,7 +1,7 @@
 ### CVE Operation
 Return/update/delete FireSight JSON specification for vision recognition pipeline that defines a CVE.
 
-* _Example:_ http://firepick/firerest/cv/1/gray/cve/calc-offset/firesight.json
+* _Example:_ http://firepick:8080/firerest/cv/1/gray/cve/calc-offset/firesight.json
 
 ### HTTP GET
 * **MIME:** application/json
