@@ -27,6 +27,8 @@ via the `cv` JSON object.
     },
     "camera_map":{
       "1":{
+	"width":800,
+	"height":200,
 	"profile_map":{
 	  "gray":{ "cve_names":[ "calc-offset", "locate-part" ] },
 	  "bgr":{ "cve_names":[ "calc-offset", "locate-part" ] }
@@ -90,9 +92,11 @@ Camera names should be URL friendly. Example:
 </pre>
 
 #### <img height=16px src=wrench.png> _camera_name_
-Maps to a JSON object that defines a camera and its profiles. Example:
+Maps to a JSON object that defines a camera by its width, height and profiles. Example:
 <pre>
 "1":{
+  "width":800,
+  "height":200,
   "profile_map":{ ... }
 }
 </pre>
