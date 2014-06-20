@@ -1,3 +1,5 @@
+[[Home]] | [[FireREST-CV]]
+
 <img src="https://raw.githubusercontent.com/wiki/firepick1/FireREST/FireREST.png">
 
 Welcome to the FireREST&trade; wiki!
