@@ -1,3 +1,5 @@
+[[Home]] | [[FireREST-CV]]
+
 ### Update Instructions (~30m)
 Update your FireREST to the [latest version](http://firepick1.github.io/firerest/cvtest.html).
 Static content builds are fast. FireFUSE builds will take longer.

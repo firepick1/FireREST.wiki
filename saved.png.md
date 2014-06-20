@@ -1,3 +1,5 @@
+[[Home]] | [[FireREST-CV]]
+
 ### CVE Operation
 Returns camera image last saved by [[save.fire]] CVE operation.
 The saved image is lossless and is available to the CVE FireSight pipeline as "saved.png".

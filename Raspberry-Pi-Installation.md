@@ -1,3 +1,5 @@
+[[Home]] | [[FireREST-CV]]
+
 Follow these instructions to install FireREST on your Raspberry Pi and turn it into a smart camera node. For best results, start with a blank SD card and dedicate that card to FireREST only. FireREST installation on an existing Raspberry Pi SD card with other software is not supported.
 
 ### Prerequisites

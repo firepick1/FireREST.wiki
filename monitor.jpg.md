@@ -1,3 +1,5 @@
+[[Home]] | [[FireREST-CV]]
+
 ### CVE Operation
 Return image for operator monitoring. This will either be the current camera image or 
 the latest FireSight pipeline output image for the camera.

@@ -1,3 +1,5 @@
+[[Home]] | [[FireREST-CV]]
+
 ### Computer Vision Configuration
 Smart camera nodes declare and define a _FireREST&trade; CV_ computer vision service 
 via the `cv` JSON object.

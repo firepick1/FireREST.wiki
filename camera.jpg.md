@@ -1,3 +1,5 @@
+[[Home]] | [[FireREST-CV]]
+
 ### CVE Operation
 Return current raw camera image.
 The returned image is lossy and compressed for best bandwidth usage.

@@ -1,3 +1,5 @@
+[[Home]] | [[FireREST-CV]]
+
 ### Reference Implementation: Raspberry Pi
 In the following, the server part of the URL is omitted.
 [Load test results](https://github.com/firepick1/FireREST/blob/master/test/sd30MB-dd-wired.log)

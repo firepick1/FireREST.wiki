@@ -1,3 +1,5 @@
+[[Home]] | [[FireREST-CV]]
+
 ### Pick and Place CVEs
 The following computer vision end points are
 useful in pick-and-place (PnP) applications.
