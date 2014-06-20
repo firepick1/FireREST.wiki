@@ -2,7 +2,7 @@
 Update your FireREST to the [latest version](http://firepick1.github.io/firerest/cvtest.html).
 Static content builds are fast. FireFUSE builds will take longer.
 
-1. `cd FireREST; git pull; sudo ./build`
+1. `cd FireREST; git pull; sudo -E ./build`
 
 ### Release Notes
 

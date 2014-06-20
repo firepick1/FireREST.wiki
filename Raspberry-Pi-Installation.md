@@ -43,7 +43,7 @@ Once you have installed a FireREST image, you can update it periodically:
 1. `ssh pi@firepick`
 1. `cd FireREST`
 1. `git pull`
-1. `sudo ./build`
+1. `sudo -E ./build`
 1. `node server/firerest.js`
 
 ### OPTION 2. FireREST Custom Installation (~60m)
@@ -59,7 +59,7 @@ From your main computer:
 1. `ssh pi@firepick`
 1. `git clone git://github.com/firepick1/FireREST; cd FireREST`
 1. `./tinypi`
-1. `time sudo ./build`
+1. `time sudo -E ./build`
 1. `node server/firerest.js`
 1. Open a browser to view [http://firepick:8080](http://firepick:8080)
 
