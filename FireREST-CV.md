@@ -78,4 +78,4 @@ Resource availability depends on CVE design and implementation.
 
 ### See Also
 * [[FireREST-CV-PnP]] Pick-and-place CVEs
-* [[FireREST-Impelementation]]
+* [[FireREST-Implementation]]
