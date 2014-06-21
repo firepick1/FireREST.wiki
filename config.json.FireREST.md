@@ -31,7 +31,7 @@ Maps to JSON object that identifies the version of the service.
 Example: <pre>"version":{"major":1,"minor":2,"patch":3}</pre>
 
 ### See Also
+* [[Configure FireREST]]
 * [[config.json]]
 * [[config.json.cv]]
 * [[config.json.FireREST]]
-

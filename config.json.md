@@ -48,6 +48,7 @@ Here is an example of _config.json_:
 The `config.json` JSON object defines the following configuration JSON objects:
 
 * [[Configure FireREST]]
+* [[config.json]]
 * [[config.json.cv]]
 * [[config.json.FireREST]]
 

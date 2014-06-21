@@ -138,5 +138,6 @@ Maps to a JSON array that names the CVEs used in the profile. Example:
 
 ### See Also
 * [[Configure FireREST]]
+* [[config.json]]
 * [[config.json.cv]]
 * [[config.json.FireREST]]
