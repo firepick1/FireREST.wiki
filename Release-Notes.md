@@ -1,6 +1,10 @@
 [[Home]] | [[FireREST-CV]]
 
-To get the latest release documented here, see [[Upgrade-FireREST]].
+To get the latest release of FireREST documented here, see [[Upgrade-FireREST]].
+For expedience during this time of rapid development, 
+FireREST and all its components are currently archived in GitHub 
+without formal version dependencies between components.
+We will consider adding formal version dependencies later as needed.
 
 ### Release Notes
 
