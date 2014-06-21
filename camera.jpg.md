@@ -15,7 +15,7 @@ the former provides more information.
 ### Synchronous, Blocking Requests
 By default, FireREST requests use cached results and do not block.
 If your application requires and is willing to wait for the latest camera image,
-use the _synchronous blocking_ form of the URL.
+use the [synchronous, blocking](Synchronous-Requests) form of the URL.
 Blocking requests monopolize FireREST resources, so use them only when needed.
 
 * _Example:_ http://firepick:8080/firerest/sync/cv/1/gray/camera.jpg
