@@ -103,6 +103,18 @@ Maps to a JSON object that defines a camera by its width, height and profiles. E
 }
 </pre>
 
+#### <img height=16px src=wrench.png> `height`
+Pixel height of camera image
+<pre>
+"width":200
+</pre>
+
+#### <img height=16px src=wrench.png> `width`
+Pixel width of camera image
+<pre>
+"width":800
+</pre>
+
 #### <img height=16px src=wrench.png> `profile_map`
 Maps to a JSON object whose attributes name and define the profile(s) provided by the camera. Example:
 <pre>
