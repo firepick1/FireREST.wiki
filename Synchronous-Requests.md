@@ -23,7 +23,7 @@ http://firepick:8080/firerest/sync/cv/1/gray/cve/calc-offset/process.fire
 
 The `/firerest/sync` and `/firerest` URLs always refer to the same resource.
 For example, if you change CVE properties using `/firerest`, the same properties
-will be avaiable using `/firerest/sync`.
+will be available using `/firerest/sync`.
 
 Although `/firerest/sync` can be used for any URL, only some resources will block:
 
