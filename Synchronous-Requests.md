@@ -28,6 +28,11 @@ will be available using `/firerest/sync`.
 Although `/firerest/sync` can be used for any FireREST URL, 
 only some resources support synchronous blocking:
 
+### FireREST Test Page
+Use the _Service_ **return** parameter to test synchronous requests.
+
+<img src="Synchronous.png">
+
 * [[process.fire]]
 * [[camera.jpg]]
 
