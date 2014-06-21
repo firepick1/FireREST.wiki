@@ -19,3 +19,4 @@ Show all hosts on local network:
 
 ### See Also
 * [[http://github.com/firepick1/firerest-cmd]]
+* [[FireREST-Utilities]]
