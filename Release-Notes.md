@@ -1,7 +1,6 @@
 [[Home]] | [[FireREST-CV]]
 
-### Instructions
-* [[Upgrade-FireREST]]
+To get the latest release documented here, see [[Upgrade-FireREST]].
 
 ### Release Notes
 
