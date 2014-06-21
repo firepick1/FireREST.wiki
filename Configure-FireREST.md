@@ -25,3 +25,5 @@ Store custom configurations in a folder such as `~/.firerest`:
 
 ### See Also
 * [[config.json]]
+* [[config.json.cv]]
+* [[config.json.FireREST]]
