@@ -12,17 +12,17 @@ Show alls hosts and FireREST services on local network:
 > ./firerest -h
 
 ### Options
->  --help
->        Print this text
+######--help
+Print this text
 
->  -h --hosts
->        List hosts on local area network assuming 24-bit subnet mask
+#####-h --hosts
+List hosts on local area network assuming 24-bit subnet mask
 
->  -s --services
->        List FireREST services on local area network assuming 24-bit subnet mask
+####-s --services
+List FireREST services on local area network assuming 24-bit subnet mask
 
->  -t --timeout
->        Change timeout from 1500ms to given number of milliseconds.
+####-t --timeout
+Change timeout from 1500ms to given number of milliseconds.
 
-###See Also
+### See Also
 * [[http://github.com/firepick1/firerest-cmd]]
