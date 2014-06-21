@@ -65,13 +65,12 @@ For example, you can use [gparted](http://gparted.org/) to shrink the Linux part
 After you minimize the partition, go ahead and Expand the Filesystem (see above) to use the entire SD card for
 normal write operations. Defragmenting your SD card can increase FireREST performance by 3x or more.
 
-Once you have installed a FireREST image, you can [update it periodically](Raspberry-Pi-Update):
+Once you have installed a FireREST image, you can [upgrade it periodically](Upgrade-FireREST):
 
 ### Read Me
 Your FireREST installation behaves differently than a standard Raspberry Pi:
 
 * FireREST requires the camera, which cannot be shared. Both _raspistill_ and _raspivid_ will fail with ENOSPC error as long as FireFUSE is mounted. 
-
 #### Troubleshooting
 
 #### I can't ssh to firepick
@@ -98,4 +97,4 @@ If you want to interrupt the web server temporarily:
 
 ### See Also
 * [[Raspberry Pi Benchmarks]]
-* [[Raspberry Pi Update]]
+* [[Upgrade-FireREST]]
