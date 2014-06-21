@@ -4,7 +4,7 @@
 Once you have installed a FireREST image, you can update it periodically:
 
 1. `ssh pi@firepick`
-1. `cd FireRES`
+1. `cd FireREST`
 1. `git pull`
 1. `sudo -E ./build`
 1. `node server/firerest.js`
