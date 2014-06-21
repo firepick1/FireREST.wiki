@@ -40,13 +40,7 @@ Once you've verified that FireREST works, go ahead and customize your Raspberry 
 1. **Advanced Options|Memory Split** `16` _Provide more RAM for compiler, etc._
 1. **Would you like to reboot now?** `Yes`
 
-Once you have installed a FireREST image, you can update it periodically:
-
-1. `ssh pi@firepick`
-1. `cd FireREST`
-1. `git pull`
-1. `sudo -E ./build`
-1. `node server/firerest.js`
+Once you have installed a FireREST image, you can [update it periodically](Raspberry-Pi-Update):
 
 ### OPTION 2. FireREST Custom Installation (~60m)
 For a custom installation equivalent to OPTION 1, start with a standard Raspberry Pi:
@@ -70,6 +64,8 @@ This will squeeze all the unchanging files together for efficient SD access.
 For example, you can use [gparted](http://gparted.org/) to shrink the Linux partition to its minimum size. 
 After you minimize the partition, go ahead and Expand the Filesystem (see above) to use the entire SD card for
 normal write operations. Defragmenting your SD card can increase FireREST performance by 3x or more.
+
+Once you have installed a FireREST image, you can [update it periodically](Raspberry-Pi-Update):
 
 ### Read Me
 Your FireREST installation behaves differently than a standard Raspberry Pi:
