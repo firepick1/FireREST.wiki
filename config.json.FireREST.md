@@ -1,4 +1,4 @@
-[[Home]] | [[FireREST-CV]]
+[[Home]] | [[FireREST-CV]] > [[Configure FireREST]]
 
 ### FireREST Configuration
 

@@ -1,4 +1,4 @@
-[[Home]] | [[FireREST-CV]]
+[[Home]] | [[FireREST-CV]] > [[Configure FireREST]]
 
 ### Computer Vision Configuration
 Smart camera nodes declare and define a _FireREST&trade; CV_ computer vision service 

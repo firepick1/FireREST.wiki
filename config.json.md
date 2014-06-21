@@ -1,4 +1,4 @@
-[[Home]] | [[FireREST-CV]]
+[[Home]] | [[FireREST-CV]] > [[Configure FireREST]]
 
 ### Overview
 This document is the reference document for _FireREST&trade;_ configuration,
