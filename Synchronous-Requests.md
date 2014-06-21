@@ -11,7 +11,7 @@ http://firepick:8080/firerest/cv/1/gray/cve/calc-offset/process.fire
 </pre>
 
 ### Synchronous, Blocking Requests
-FireREST also provides _synchronous blocking requests_. Blocking requests 
+FireREST also provides _synchronous blocking requests_ to key resources. Blocking requests 
 guarantee that the request will use the most current information. However,
 blocking requests should be used sparingly and never for monitoring.
 To specify a blocking request, simply use `/firerest/sync` instead of `/firerest`
