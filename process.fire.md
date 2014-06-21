@@ -22,7 +22,7 @@ Individual CVE's may mandate stage naming standards, etc.
 ### Synchronous, Blocking Requests
 Many computer vision operations require the latest camera image. 
 By default, FireREST requests use cached results and do not block.
-If your application is willing to wait for the latest camera image,
+If your application needs and is willing to wait for the latest camera image,
 use the _synchronous blocking_ form of the URL.
 Blocking requests monopolize FireREST resources, so use them only when needed.
 
@@ -32,5 +32,6 @@ Blocking requests monopolize FireREST resources, so use them only when needed.
 * [[FireREST-CV]]
 * [[FireREST-CV-PnP]]
 * [[output.jpg]]
+* [[camera.jpg]]
 * [[Synchronous-Requests]]
 
