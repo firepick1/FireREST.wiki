@@ -23,3 +23,5 @@ Store custom configurations in a folder such as `~/.firerest`:
 1. Verify your changes
 1. `node server/firerest.js`
 
+### See Also
+* [[config.json]]

@@ -32,5 +32,5 @@ Example: <pre>"version":{"major":1,"minor":2,"patch":3}</pre>
 
 ### See Also
 * [[config.json]]
-* [[config.cv]]
+* [[config.json.cv]]
 
