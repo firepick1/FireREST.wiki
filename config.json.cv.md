@@ -106,7 +106,7 @@ Maps to a JSON object that defines a camera by its width, height and profiles. E
 #### <img height=16px src=wrench.png> `height`
 Pixel height of camera image
 <pre>
-"width":200
+"height":200
 </pre>
 
 #### <img height=16px src=wrench.png> `width`
