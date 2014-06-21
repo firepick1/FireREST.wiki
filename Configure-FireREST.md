@@ -1,31 +1,22 @@
 [[Home]] | [[FireREST-CV]]
 
 ### Overview
-To configure FireREST, you'll need to change your [[config.json]] file. 
-The easiest way to do this is to create a Git branch for your changes.
-This will let you maintain history of your changes while still being able 
-to merge in new FireREST releases.
-
-### Create a Git branch named "custom"
-1. `git checkout -b custom`
-
-### Customize FireREST
-Login to your Raspberry Pi:
+To customize FireREST, you'll need to provide a custom version of [[config.json]] file. 
+This documentation assumes that your current directory is FireREST:
 
 1. `ssh pi@firepick`
 1. `cd FireREST`
-1. Edit config.json with the editor of your choice
-1. `git commit -am "my own special customization"`
-1. `sudo cp config.json /var/firerest/config.json`
-1. Reboot your Pi
-1. `cat /var/log/firefuse.log`
+
+### Create a custom configuration
+1. `mdkir custom`
+1. `cp www\firerest\config.json custom\myconfig.json`
+1. Edit `custom\myconfig.json` with your favorite editor
+1. For more information see [[config.json]]
+
+### Update FireREST configuration
+Login to your Raspberry Pi:
+
+1. `fire/config custom/myconfig`
 1. Verify your changes
 1. `node server/firerest.js`
-
-
-### Update FireREST 
-From your custom branch:
-
-1. `git fetch`
-1. `git merge origin/master`
 
