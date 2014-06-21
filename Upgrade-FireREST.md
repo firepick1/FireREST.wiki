@@ -1,10 +1,11 @@
 [[Home]] | [[FireREST-CV]] 
 ### Synopsis
-**fire/upgrade** _myconfig.json_
+**fire/upgrade** 
 
 ### Description
 Updates your version of FireREST to the latest release, performing all
-required build steps. 
+required build steps. Depending on the size of the upgrade, this may take
+1-30 minutes.
 
 ### Usage
 1. `ssh pi@firepick`
@@ -12,4 +13,4 @@ required build steps.
 1. `fire/upgrade`
 
 ### See Also
-1. [[Release Notes]]
+* [[Release Notes]]
