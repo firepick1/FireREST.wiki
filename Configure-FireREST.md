@@ -10,8 +10,7 @@ This documentation assumes that your current directory is FireREST:
 1. `cd FireREST`
 
 ### Create a custom configuration
-You may find it convenient to store all your custom configurations in the same folder,
-such as `~/.firerest`:
+Store custom configurations in a folder such as `~/.firerest`:
 
 1. `mdkir ~/.firerest`
 1. Copy default configuration to start with:
