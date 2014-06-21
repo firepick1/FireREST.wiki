@@ -1,6 +1,8 @@
 [[Home]] | [[FireREST-CV]]
+### Synopsis
+> `fire/config _myconfig.json_`
 
-### Overview
+### Description
 To customize FireREST, you'll need to provide a custom version of [[config.json]] file. 
 This documentation assumes that your current directory is FireREST:
 
