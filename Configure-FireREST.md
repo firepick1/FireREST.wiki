@@ -10,6 +10,9 @@ This documentation assumes that your current directory is FireREST:
 1. `cd FireREST`
 
 ### Create a custom configuration
+You may find it convenient to store all your custom configurations in the same folder,
+such as `~/.firerest`:
+
 1. `mdkir ~/.firerest`
 1. Copy default configuration to start with:
 1. `cp www/firerest/config.json ~/.firerest/myconfig.json`
@@ -17,8 +20,6 @@ This documentation assumes that your current directory is FireREST:
 1. For more configuration information see [[config.json]]
 
 ### Update FireREST configuration
-Login to your Raspberry Pi:
-
 1. `fire/config ~/.firerest/myconfig.json`
 1. Verify your changes
 1. `node server/firerest.js`
