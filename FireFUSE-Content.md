@@ -1,7 +1,6 @@
 [[Home]] | [[FireREST-CV]]
 
-FireREST web services can run on any computer. 
-With FireFUSE content, FireSight computer vision processing is available from live camera images.
+FireFUSE: A FireREST file system
 FireFUSE is a virtual [FUSE](http://fuse.sourceforge.net/) file system that provides
 all FireREST functionality at the file system level mounted on `/dev/firefuse`. 
 Each FireREST resource corresponds
