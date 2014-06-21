@@ -1,6 +1,6 @@
 [[Home]] | [[FireREST-CV]]
 
-### Cached Responses
+### Cached Responses (Fast)
 FireREST is designed to respond quickly to client requests without blocking.
 Work is performed in a background thread and results are made available to subsequent requests.
 This mode of operation relies on _cached responses_ to minimize request latency 
@@ -10,7 +10,7 @@ and maximize scalability. By default, all requests use cached responses. Example
 http://firepick:8080/firerest/cv/1/gray/cve/calc-offset/process.fire
 </pre>
 
-### Synchronous, Blocking Requests
+### Synchronous, Blocking Requests (Fresh)
 FireREST also provides _synchronous blocking requests_ for key resources. Blocking requests 
 guarantee that the request will use the most current information. However,
 blocking requests should be used sparingly and never for monitoring.
@@ -30,6 +30,7 @@ only some resources support synchronous blocking:
 
 ### FireREST Test Page
 Use the _Service_ **return** parameter to test synchronous requests.
+Choose Fast or Fresh.
 
 <img src="Synchronous.png">
 
