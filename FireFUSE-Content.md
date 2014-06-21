@@ -16,7 +16,7 @@ It's also easy to write a computer vision application or shell script that
 uses FireFUSE directly. For example, you can get the current camera image
 from a remote FireREST/FireFUSE computer as follows:
 
-* `rcp pi@firepick:/dev/firefuse/cv/1/camera.jpg`
+* `rcp pi@firepick:/dev/firefuse/cv/1/camera.jpg .`
 
 Supported FireREST/FireFUSE implementations include:
 
