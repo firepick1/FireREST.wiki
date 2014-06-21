@@ -5,10 +5,10 @@
 Discovers hosts and FireREST services on local area network.
 
 ### Usage
-Show alls hosts and FireREST services on local network:
+Show all hosts and FireREST services on local network:
 > ./firerest -h -s
 
-Show alls hosts and FireREST services on local network:
+Show all hosts on local network:
 > ./firerest -h
 
 ### Options
