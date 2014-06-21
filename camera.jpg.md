@@ -3,6 +3,8 @@
 ### CVE Operation
 Return current raw camera image.
 The returned image is lossy and compressed for best bandwidth usage.
+For monitoring, use [[monitor.jpg]] instead of [[camera.jpg]], since
+the former provides more information.
 
 * _Example:_ http://firepick:8080/firerest/cv/1/gray/camera.jpg
 
@@ -10,10 +12,19 @@ The returned image is lossy and compressed for best bandwidth usage.
 * **MIME:** image/jpeg
 * **status 404:** Camera not available
 
+### Synchronous, Blocking Requests
+By default, FireREST requests use cached results and do not block.
+If your application requires and is willing to wait for the latest camera image,
+use the _synchronous blocking_ form of the URL.
+Blocking requests monopolize FireREST resources, so use them only when needed.
+
+* _Example:_ http://firepick:8080/firerest/sync/cv/1/gray/camera.jpg
+
 ### See Also
 * [[FireREST-CV]]
 * [[FireREST-CV-PnP]]
 * [[camera.jpg]]
 * [[output.jpg]]
 * [[monitor.jpg]]
+* [[Synchronous-Requests]]
 
