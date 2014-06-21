@@ -14,4 +14,4 @@ However, with new major or minor versions will run longer (<30m) as dependencies
 
 ### Release Notes
 
-* **0.8.0** Added [synchronous, blocking requests](Synchronous-Requests)
+* **0.8.0** [Synchronous Requests]
