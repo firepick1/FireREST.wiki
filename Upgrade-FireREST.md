@@ -12,6 +12,11 @@ required build steps. Depending on the size of the upgrade, this may take
 1. `cd FireREST`
 1. `fire/upgrade`
 
+### Troubleshooting
+
+##### fire/upgrade: command not found 
+Execute `git pull` and retry.
+
 ### See Also
 * [[Release Notes]]
 * [[Build-FireREST]]
