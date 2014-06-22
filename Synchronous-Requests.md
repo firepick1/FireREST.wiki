@@ -30,6 +30,7 @@ only some resources support synchronous blocking:
 
 * [[process.fire]]
 * [[camera.jpg]]
+* [gcode.fire (POST)](gcode.fire)
 
 ### FireREST Test Page
 Use the _Service_ **return** parameter to test synchronous requests.
