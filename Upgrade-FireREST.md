@@ -23,6 +23,9 @@ Execute `git pull` and retry.
 <img src="warning.png" height=12px> **fire/upgrade: command not found **
 > Execute `git pull` and retry.
 
+**fire/upgrade: command not found **
+> Execute `git pull` and retry.
+
 **<img src="warning.png" height=12px> fire/upgrade: command not found **
 
 Execute `git pull` and retry.
