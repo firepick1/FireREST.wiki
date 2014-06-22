@@ -18,7 +18,7 @@ Here is a sample _FireREST CNC_ url that refers to a DCE named, "tinyg".
 ### DCE REST Resources
 Each DCE can support one or more REST resources:
 <table> <tr><th>Resource</th><th>DCE Operation</th></tr>
-<tr><th>[[gcode.fire]]</th> <td>Execute given [GCODE](http://en.wikipedia.org/wiki/G-code) command</td></tr>
+<tr><th>[[gcode.fire]]</th> <td>Execute given <a href="http://en.wikipedia.org/wiki/G-code">GCODE</a> command</td></tr>
 <tr><th>[[properties.json]]</th> <td>Read/write configurable parameters (if supported)</td></tr>
 </table>
 
