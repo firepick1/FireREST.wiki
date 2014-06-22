@@ -14,7 +14,7 @@ required build steps. Depending on the size of the upgrade, this may take
 
 ### Troubleshooting
 
-##### fire/upgrade: command not found 
+##### <i class="icon-large icon-warning-sign"></i> fire/upgrade: command not found 
 Execute `git pull` and retry.
 
 ### See Also
