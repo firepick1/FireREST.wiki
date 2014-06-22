@@ -13,7 +13,7 @@ motion controller. For example, a dual-gantry XYZ machine
 might work best with two 3-axis DCEs, or it could have a single 6-axis DCE.
 Here is a sample _FireREST CNC_ url that refers to a DCE named, "tinyg".
 
-* _Example:_ http://firepick:8080/firerest/cnc/tinyg/gcode.fire
+* _Example:_ http://firepick:8080/firerest/sync/cnc/tinyg/gcode.fire
 
 ### DCE REST Resources
 Each DCE can support one or more REST resources:
