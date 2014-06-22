@@ -17,7 +17,12 @@ required build steps. Depending on the size of the upgrade, this may take
 ##### <img src="warning.png" height=12px> fire/upgrade: command not found 
 Execute `git pull` and retry.
 
-##### <img src="warning.png" height=12px> fire/upgrade: command not found 
+**<img src="warning.png" height=12px> fire/upgrade: command not found **
+
+> Execute `git pull` and retry.
+
+**<img src="warning.png" height=12px> fire/upgrade: command not found **
+
 Execute `git pull` and retry.
 
 > **<img src="warning.png" height=12px> fire/upgrade: command not found **
