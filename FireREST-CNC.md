@@ -1,6 +1,6 @@
 [[Home]] > [[FireREST-CNC]]
 
-### Computer Numerical Control (CNC) REST API
+### CNC REST API
 _FireREST CNC_ is a 
 [REST](http://en.wikipedia.org/wiki/Representational_state_transfer) 
 API for Computer Numerical Control (CNC) device controllers and simulators.
