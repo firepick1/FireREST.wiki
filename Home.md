@@ -24,8 +24,9 @@ Following are test pages that exercise and demonstrate the _FireREST&trade;_ pro
 using static content. Although these pages are for demonstration, they
 also serve as a reference implementation of the HTTP GET portion of the protocols:
 
-* [FireREST/CV computer vision](http://firepick1.github.io/firerest/cvtest.html)
-* TBD
+* [FireREST/CV computer vision](http://firepick1.github.io/firerest/html/cv/index.html)
+* [FireREST/CNC machine control ](http://firepick1.github.io/firerest/html/cnc/index.html)
+* (more to come)
 
 ### Dive in and get started
 Install an existing implementation or roll your own:
