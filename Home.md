@@ -1,6 +1,5 @@
 <img src="https://raw.githubusercontent.com/wiki/firepick1/FireREST/FireREST.png">
 
-#### Welcome
 Welcome to the FireREST&trade; wiki!
 
 <table>
@@ -13,7 +12,6 @@ Welcome to the FireREST&trade; wiki!
 [[Upgrade-FireREST]] <br>
 </td></tr>
 </table>
-
 
 FireREST&trade; is an [open-source](https://github.com/firepick1/FireREST/blob/master/LICENSE) REST protocol for automated manufacturing. With FireREST&trade;, you can connect 
 smart camera nodes, CNC application nodes, CNC machines and browser GUIs in a flexible, extensible
