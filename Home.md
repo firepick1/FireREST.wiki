@@ -1,4 +1,6 @@
-<table><tr><td>
+<table><tr><th>
+Quick Links
+</th></tr><tr><td>
 [[Raspberry-Pi-Installation]]<br>
 [[FireREST-Utilities]]<br>
 [[FireREST-CNC]]<br>
