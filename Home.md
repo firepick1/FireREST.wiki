@@ -1,9 +1,10 @@
-#### Points of interest
-* [[Raspberry-Pi-Installation]]
-* [[FireREST-Utilities]]
-* [[FireREST-CNC]]
-* [[FireREST-CV]]
-* [[Upgrade-FireREST]] 
+<table><tr><td>
+[[Raspberry-Pi-Installation]]<br>
+[[FireREST-Utilities]]<br>
+[[FireREST-CNC]]<br>
+[[FireREST-CV]]<br>
+[[Upgrade-FireREST]] <br>
+</td></tr></table>
 
 <img src="https://raw.githubusercontent.com/wiki/firepick1/FireREST/FireREST.png">
 
