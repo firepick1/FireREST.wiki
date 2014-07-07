@@ -1,12 +1,14 @@
-<table><tr><th>
-Quick Links
-</th></tr><tr><td>
+#### Quick Links
+<table>
+<tr><th> Quick Links </th></tr>
+<tr><td>
 [[Raspberry-Pi-Installation]]<br>
 [[FireREST-Utilities]]<br>
 [[FireREST-CNC]]<br>
 [[FireREST-CV]]<br>
 [[Upgrade-FireREST]] <br>
-</td></tr></table>
+</td></tr>
+</table>
 
 <img src="https://raw.githubusercontent.com/wiki/firepick1/FireREST/FireREST.png">
 
