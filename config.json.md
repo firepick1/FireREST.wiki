@@ -1,5 +1,3 @@
-[[Home]] | [[FireREST-CV]] > [[Configure FireREST]]
-
 ### Overview
 This document is the reference document for _FireREST&trade;_ configuration,
 which is specified by _config.json_. 

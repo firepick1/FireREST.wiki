@@ -1,5 +1,3 @@
-[[Home]] | [[FireREST-CV]]
-
 ### CVE Operation
 Process current camera image using CVE FireSight pipeline and return 
 resulting JSON computer vision data model. 

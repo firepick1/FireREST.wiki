@@ -1,4 +1,9 @@
-[[Home]] | [[FireREST-CV]]
+Build-FireREST.md
+camera400x400.jpg
+camera.jpg.md
+config.json.cv.md
+config.json.FireREST.md
+[[FireREST-Utilities]] | [[FireREST-CNC]] | [[FireREST-CV]] | [[Raspberry-Pi-Installation]] | [[Upgrade-FireREST]] 
 
 <img src="https://raw.githubusercontent.com/wiki/firepick1/FireREST/FireREST.png">
 

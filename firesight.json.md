@@ -1,5 +1,3 @@
-[[Home]] | [[FireREST-CV]]
-
 ### CVE Operation
 Return/update/delete FireSight JSON specification for vision recognition pipeline that defines a CVE.
 

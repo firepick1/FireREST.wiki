@@ -1,5 +1,3 @@
-[[Home]] | [[FireREST-CV]]
-
 ### CVE Operation
 Saves current camera image as [[saved.png]] for later use by the CVE.
 Returns JSON model with information about the saved image.

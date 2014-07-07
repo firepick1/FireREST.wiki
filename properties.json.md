@@ -1,5 +1,3 @@
-[[Home]] | [[FireREST-CV]]
-
 ### CVE Operation
 Return/update JSON CVE mutable properties. 
 Properties are added to the CVE FireSight pipeline as parameters available to all stages.

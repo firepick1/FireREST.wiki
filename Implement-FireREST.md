@@ -1,5 +1,3 @@
-[[Home]] | [[FireREST-CV]]
-
 ### Implementation Strategy
 The easiest way to implement a smart camera node that supports FireREST is to use Linux.
 Linux is available on most embedded systems. 

@@ -1,5 +1,3 @@
-[[Home]] > [[FireREST-CNC]]
-
 ### DCE Operation
 Executes given [GCODE](http://en.wikipedia.org/wiki/G-code) command.
 Returns JSON result.

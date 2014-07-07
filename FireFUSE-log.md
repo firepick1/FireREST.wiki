@@ -1,4 +1,3 @@
-[[Home]] > [[FireREST-Utilities]]
 ### Synopsis
 **fire/log** _[-c|-t|-d|-i|-h]_
 

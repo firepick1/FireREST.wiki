@@ -1,5 +1,3 @@
-[[Home]] | [[FireREST-CV]]
-
 ### FireFUSE: A FireREST file system
 [FireFUSE](https://github.com/firepick1/FireFuse) is a virtual multi-threaded [FUSE](http://fuse.sourceforge.net/) file system that provides
 all FireREST functionality at the file system level mounted on `/dev/firefuse`. 

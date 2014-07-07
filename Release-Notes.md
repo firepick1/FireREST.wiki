@@ -1,5 +1,3 @@
-[[Home]] | [[FireREST-CV]]
-
 To get the latest release of FireREST, see [[Upgrade-FireREST]]
 or [[Raspberry-Pi-Installation]].
 For expedience during this time of rapid development, 

@@ -1,5 +1,3 @@
-[[Home]] | [[FireREST-CV]]
-
 ### Cached Responses (Fast)
 FireREST is designed to respond quickly to client requests without blocking.
 Work is performed in a background thread and results are made available to subsequent requests.

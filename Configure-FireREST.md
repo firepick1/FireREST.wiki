@@ -1,4 +1,3 @@
-[[Home]] | [[FireREST-CV]] > [[Configure FireREST]]
 ### Synopsis
 **fire/config** _myconfig.json_
 

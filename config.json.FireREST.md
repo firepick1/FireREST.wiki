@@ -1,5 +1,3 @@
-[[Home]] | [[FireREST-CV]] > [[Configure FireREST]]
-
 ### FireREST Configuration
 
 ### Reference

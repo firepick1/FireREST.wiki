@@ -1,5 +1,3 @@
-[[Home]] | [[FireREST-CV]]
-
 ### Implementation Strategy
 This document describes some considerations for implementing the FireREST/CV protocol.
 

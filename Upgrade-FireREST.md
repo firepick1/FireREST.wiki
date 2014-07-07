@@ -1,4 +1,3 @@
-[[Home]] | [[FireREST-CV]] 
 ### Synopsis
 **fire/upgrade** 
 
