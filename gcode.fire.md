@@ -7,7 +7,7 @@ Returns JSON result.
 ### HTTP POST
 The POST method initiates a GCODE action. The returned
 JSON provides the state of the GCODE action. [[Synchronous requests]]
-return the copmleted state of the GCODE action. Cached requests
+return the completed state of the GCODE action. Cached requests
 may return status pending.
 
 * **output:** application/json. 
