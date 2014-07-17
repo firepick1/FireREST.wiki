@@ -23,7 +23,7 @@ Store custom configurations in a folder such as `~/.firerest`:
 1. `node server/firerest.js`
 
 ### Example: Change camera image size to 400x400 pixels
-1. `fire/config examples/config400x400.json`
+1. `fire/config -e examples/400x400.json`
 
 <a href=camera400x400.jpg><img height=100 src=camera400x400.jpg></a>
 
