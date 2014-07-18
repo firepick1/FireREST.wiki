@@ -6,6 +6,9 @@ without formal version dependencies between components.
 We will consider adding formal version dependencies later as needed.
 
 ##### FireREST 0.11.0
+* `fire/config` -D option sets default configuration file
+
+##### FireREST 0.11.0
 * [find-crash-dummy](https://github.com/firepick1/FireSight/wiki/op-matchTemplate#example-find-the-crash-dummy-pipeline) Fiducial detection and CVE
 * [POST saved.png](https://github.com/firepick1/FireREST/wiki/saved.png) allows you to POST a PNG image to a CVE pipeline's [[saved.png]]
 
