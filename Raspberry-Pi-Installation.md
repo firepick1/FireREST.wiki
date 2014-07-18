@@ -34,7 +34,7 @@ Once you've verified that FireREST works, go ahead and customize your Raspberry 
 1. **Internationalisation Options | Change Locale** _choose a UTF-8 locale such as en_US.UTF-8_
 1. **Internationalisation Options | Change Timezone** _where you live_
 1. **Enable Camera** `Yes`
-1. **Overclock** `High` _usually works. If your RPi freeze intermittently, choose a lower speed._
+1. **Overclock** `Turbo` _If your RPi freezes intermittently, choose a lower speed or [add a heat sink](http://www.amazon.com/s/?ie=UTF8&keywords=raspberry+pi+heatsink&tag=googhydr-20&index=aps&hvadid=19545147444&hvpos=1t1&hvexid=&hvnetw=g&hvrand=4750683557984902252&hvpone=&hvptwo=&hvqmt=e&hvdev=c&ref=pd_sl_1zakvwnp1y_e)_
 1. **Advanced Options|Memory Split** `16` _Provide more RAM for compiler, etc._
 1. **Would you like to reboot now?** `Yes`
 
@@ -53,8 +53,8 @@ From your main computer:
 1. `ssh pi@firepick`
 1. `git clone git://github.com/firepick1/FireREST; cd FireREST`
 1. `./tinypi`
-1. `time sudo -E ./build`
-1. `node server/firerest.js`
+1. `. ./build`
+1. `fire/web -s`
 1. Open a browser to view [http://firepick:8080](http://firepick:8080)
 
 For best performance, be sure to defragment the Linux partition after you customize your FireREST installation.
