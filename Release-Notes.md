@@ -5,6 +5,12 @@ FireREST and all its components are currently archived in GitHub
 without formal version dependencies between components.
 We will consider adding formal version dependencies later as needed.
 
+##### FireREST 0.12.0
+* `OpenCV 2.4.8 Raspberry Pi` to support Simon's estimate-px-per-mm
+* Copyright include Simon
+* `grunt` JavaScript utility program build prerequisite
+* `tmux` terminal multiplexer installed for easier maintenance
+
 ##### FireREST 0.11.0
 * `fire/config` -D option sets default configuration file
 
