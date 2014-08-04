@@ -5,6 +5,10 @@ FireREST and all its components are currently archived in GitHub
 without formal version dependencies between components.
 We will consider adding formal version dependencies later as needed.
 
+##### FireREST 0.12.1
+* Remove `OpenCV 2.3` if installed
+* Ask for sudo earlier for expedited build
+
 ##### FireREST 0.12.0
 * `OpenCV 2.4.8 Raspberry Pi` to support Simon's estimate-px-per-mm
 * Copyright include Simon
