@@ -13,8 +13,12 @@ the former provides more information.
 ### HTTP POST (recommended)
 Support for HTTP POST enables additional use cases such as external
 image acquistion and camera-less computer vision testing. For example,
-this capability was added to FireREST/FireFUSE in order to leverage
-existing _raspistill_ software for camera image acquisition.
+this capability was added to FireFUSE in order to leverage
+existing _raspistill_ software for camera image acquisition. Adding the
+capability to FireFUSE automatically provides it to FireREST/CV via
+NodeJS. The FireREST/CV utility of HTTP POST for camera.jpg will probably
+be limited to system testing, since it is now possible at the FireREST/CV level with mock
+images. Additional use cases may evolve.
 
 * **MIME:** image/jpeg
 * **status 404:** Camera not available
