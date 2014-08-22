@@ -10,6 +10,15 @@ the former provides more information.
 * **MIME:** image/jpeg
 * **status 404:** Camera not available
 
+### HTTP POST (recommended)
+Support for HTTP POST enables additional use cases such as external
+image acquistion and camera-less computer vision testing. For example,
+this capability was added to FireREST/FireFUSE in order to leverage
+existging _raspistill_ software for camera image acquisition.
+
+* **MIME:** image/jpeg
+* **status 404:** Camera not available
+
 ### Synchronous, Blocking Requests
 By default, FireREST requests use cached results and do not block.
 If your application requires and is willing to wait for the latest camera image,
