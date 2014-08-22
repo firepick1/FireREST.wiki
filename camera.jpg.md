@@ -14,7 +14,7 @@ the former provides more information.
 Support for HTTP POST enables additional use cases such as external
 image acquistion and camera-less computer vision testing. For example,
 this capability was added to FireREST/FireFUSE in order to leverage
-existging _raspistill_ software for camera image acquisition.
+existing _raspistill_ software for camera image acquisition.
 
 * **MIME:** image/jpeg
 * **status 404:** Camera not available
