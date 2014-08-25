@@ -1,0 +1,1 @@
+# FireREST log notes
