@@ -80,7 +80,7 @@ Your local network should detect your Raspberry Pi as `firepick` when it boots u
 1. Reboot your router and it may wake up and see your Raspberry Pi
 
 #### How do I turn off firerest web server?
-When you type `node server/firerest.js`, you launch the FireREST web server and you command prompt 
+When you type `node FireREST/server/firerest.js`, you launch the FireREST web server and you command prompt 
 is no longer available as long as the web server is running. 
 If you want to kill the web server:
 
