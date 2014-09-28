@@ -40,7 +40,7 @@ Once you've verified that FireREST works, go ahead and customize your Raspberry 
 
 Once you have installed a FireREST image, you can [update it periodically](Raspberry-Pi-Update):
 
-### OPTION 2. FireREST Custom Installation (~60m)
+### OPTION 2. FireREST Custom Installation (~120m)
 For a custom installation equivalent to OPTION 1, start with a standard Raspberry Pi:
 
 1. [Pre-configure your Raspberry Pi](https://github.com/firepick1/FirePick/wiki/EPIB)
@@ -79,6 +79,7 @@ Your local network should detect your Raspberry Pi as `firepick` when it boots u
 1. Attach monitor and keyboard to your Raspberry Pi and use
 [ifconfig](http://en.wikipedia.org/wiki/Ifconfig) to determine the IP address of your Raspberry Pi, 
 1. Reboot your router and it may wake up and see your Raspberry Pi
+1. Use a wired connection (wifi tends to be sluggish)
 
 #### How do I turn off firerest web server?
 
