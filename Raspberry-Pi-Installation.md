@@ -16,7 +16,7 @@ FireREST on the second SD card, choosing one of the options below.
 For a quick installation, download, unzip and install a pre-built FireREST Raspberry Pi image on an SD card in 
 place of the standard Raspberry Pi image: 
 
-* [FireREST sd-image-070614.gz](https://drive.google.com/file/d/0Bxwx5FQhk4CvWGk5QzJ2QVZQbUE/edit?usp=sharing)
+* [FireREST sd-image-140928.gz](https://drive.google.com/file/d/0Bxwx5FQhk4CvRHQyOXZ2M2pHeVk/edit?usp=sharing)
 
 Your newly installed SD image is named `firepick` instead of `raspberrypi`.
 Login and complete your Raspberry Pi installation:

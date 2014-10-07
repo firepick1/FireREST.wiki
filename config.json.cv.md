@@ -45,6 +45,26 @@ via the `cv` JSON object.
 Maps to the definition of a computer vision service. Example:
 <pre>
 "cv":{
+  "maxfps":1.4,
+  "cve_map":{ ... },
+  "camera_map":{ ... }
+}
+</pre>
+
+#### <img height=16px src=wrench.png> `maxfps`
+Image acquistion is handled by _raspistill_, the standard Raspberry Pi still camera.
+For pick-and-place use cases, it's critical to have up-to-date images so that
+we can use vision to coordinate motion. We trigger image capture by sending SIGUSR1
+to _raspistill_ to save the image to /dev/firefuse/cv/1/camera.jpg. Empirically,
+we have learned that raspistill freezes up when these signals are sent too frequently.
+As a result, FireFUSE throttles the number of captures using _maxfps_, which is
+"maximum frames per second":
+
+* **maxfps 1.4** Overclock HIGH
+
+<pre>
+"cv":{
+  "maxfps":1.4,
   "cve_map":{ ... },
   "camera_map":{ ... }
 }
