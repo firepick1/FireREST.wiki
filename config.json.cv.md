@@ -60,13 +60,13 @@ we have learned that raspistill freezes up when these signals are sent too frequ
 As a result, FireFUSE throttles the number of captures using _maxfps_, which is
 "maximum frames per second":
 
-* **maxfps 1.4** Overclock HIGH
+* **maxfps 1.4** Overclock HIGH (Default)
+* **maxfps 2.5** Overclock TURBO
 
 <pre>
 "cv":{
   "maxfps":1.4,
-  "cve_map":{ ... },
-  "camera_map":{ ... }
+   ...
 }
 </pre>
 
