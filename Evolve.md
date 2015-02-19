@@ -60,7 +60,9 @@ We can use Evolve to calculate the square root of 200:
 			kids.push(mutate(parent1, 1, N2)); 
 		} else {	// deep search
 			var spread = Math.abs(parent1-parent2);
-			kids.push(mutate(parent1, Math.max(1, parent1-spread), Math.min(N2,parent1+spread)));
+			var low = Math.max(1, parent1-spread);
+			var high = Math.min(N2, parent1+spread);
+			kids.push(mutate(parent1, low, high));
 		}
 
 		return kids;
