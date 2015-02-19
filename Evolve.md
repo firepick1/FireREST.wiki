@@ -2,7 +2,7 @@
 
 Evolve is a simple genetic solver that iterates from a starting
 generation until a solution is found or the maximum number of
-generations is exceeded. From each generation, a number of __elite__ candidates are retained and included in the next generation.
+generations is exceeded. From each generation, a number of elite candidates are retained and included in the next generation.
 Each generation is culled to a given number of survivors, which are used to populate the next generation.
 Evolve requires the following client-provided functions:
 
@@ -13,16 +13,15 @@ Evolve requires the following client-provided functions:
 ### Usage
 
 <code>
-function generate(parent1, parent2, mutate) { ... return [...]}
-function compare(candidate1, candidate2) { return ... ? -1 : 1 }
-function isDone(n, generation) { return ... ? true : false }
+	function generate(parent1, parent2, mutate) { ... return [...]}
+	function compare(candidate1, candidate2) { return ... ? -1 : 1 }
+	function isDone(n, generation) { return ... ? true : false }
 
-var evolve = new firepick.Evolve(generate, compare);
-var solutions = evolve.solve([guess1], isDone);
-if (evolve.status === true) {
-	console.log("Solution found solutions is: " + JSON.stringify(solutions[0]));
-} else {
-}
+	var evolve = new firepick.Evolve(generate, compare); var solutions = evolve.solve([guess1], isDone);
+	if (evolve.status === true) {
+		console.log("Solution found solutions is: " + JSON.stringify(solutions[0]));
+	} else {
+	}
 </code>
 
 ### Customization
