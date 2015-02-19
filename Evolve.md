@@ -82,4 +82,12 @@ We can use Evolve to calculate the square root of 200:
 		console.log("No acceptable solution found after " + evolve.iGeneration + " generations");
 	};
 	console.log("Last generation:" + JSON.stringify(solutions));
-	</code>
+</code>
+
+Sample output:
+<code>
+
+	The square root of 200 is 14.141570085623052
+	Last generation:[14.141570085623052,14.150935461527204,14.153892698614934,14.17426997671429,14.19392792483326,14.332573518864258,13.91076108853851,14.688915834371711,14.733652675545184,15.560874432759821]
+
+</code>
