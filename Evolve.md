@@ -11,17 +11,20 @@ Evolve requires the following client-provided functions:
 * **isDone(n, generation)** should return true when an acceptable solution is found and false to continue iterating. Non-convergent termination is handled by returning anything else. The returned result is stored in the __status__ attribute of the Evolve instance.
 
 ### Usage
-
+To solve a problem using Evolve, simply declare the __generate__,
+__compare__, and __isDone__ functions and pass them to an Evolve instance:
 <code>
 
 	function generate(parent1, parent2, mutate) { ... return [...]}
 	function compare(candidate1, candidate2) { return ... ? -1 : 1 }
 	function isDone(n, generation) { return ... ? true : false }
 
-	var evolve = new firepick.Evolve(generate, compare); var solutions = evolve.solve([guess1], isDone);
+	var evolve = new firepick.Evolve(generate, compare); 
+	var solutions = evolve.solve([guess1], isDone);
 	if (evolve.status === true) {
-		console.log("Solution found solutions is: " + JSON.stringify(solutions[0]));
+		console.log("Solution is: " + JSON.stringify(solutions[0]));
 	} else {
+		console.log("No solution found");
 	}
 </code>
 
