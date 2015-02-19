@@ -13,6 +13,7 @@ Evolve requires the following client-provided functions:
 ### Usage
 
 <code>
+
 	function generate(parent1, parent2, mutate) { ... return [...]}
 	function compare(candidate1, candidate2) { return ... ? -1 : 1 }
 	function isDone(n, generation) { return ... ? true : false }
