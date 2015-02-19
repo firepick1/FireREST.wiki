@@ -35,6 +35,7 @@ Customization is supported with the following fluent interface chained methods:
 * **withSurvivors(nSurvivors)** sets the number of survivors that are used to seed the next generation. Non-survivors are culled. Default is `20`.
 * **withMutate(mutate)** sets the default mutator passed to __generate(parent1, parent2, mutate)__. Default mutator is __mutate(value,low,high)__, which is a quasi-Gaussian number generator that returns a number within the [low,high] interval using a probability distribution whose median is __value__.
 
+
 ### Example
 We can use Evolve to calculate the square root of 200:
 <code>
